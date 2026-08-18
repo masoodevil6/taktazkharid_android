@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginTop="@dimen/marginCenterStandard"
+    android:paddingBottom="@dimen/marginCenterStandard"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:layout_marginTop="@dimen/marginCenterStandard"
+        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+        android:textStyle="bold"
+        android:text="@string/fragmentInfoOrderClient_textView_descriptionSelectStateOrder"
+        style="@style/text_grey_medium"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_layoutStatusOrderClient_btnPaymentOrder"
+        android:layout_marginVertical="@dimen/marginCenterStandard"
+        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+        android:clickable="true"
+        android:foreground="?android:selectableItemBackground"
+        app:cardCornerRadius="@dimen/cardView_radiusLow"
+        app:cardBackgroundColor="@color/lightBlue_500"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_margin="@dimen/marginCenterStandard"
+            android:gravity="center"
+            android:text="@string/fragmentInfoOrderClient_textView_titleBtnStatePaymentOrder"
+            style="@style/text_white_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </androidx.cardview.widget.CardView>
+
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_layoutStatusOrderClient_btnCancelOrder"
+        android:layout_marginVertical="@dimen/marginCenterStandard"
+        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+        android:clickable="true"
+        android:foreground="?android:selectableItemBackground"
+        app:cardCornerRadius="@dimen/cardView_radiusLow"
+        app:cardBackgroundColor="@color/red_400"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_margin="@dimen/marginCenterStandard"
+            android:gravity="center"
+            android:text="@string/fragmentInfoOrderClient_textView_titleBtnSCancelOrder"
+            style="@style/text_white_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/grey_200"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_dialogFragmentChangePassword_toolBar"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:background="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="?actionBarSize">
+
+                <ImageView
+                    android:id="@+id/imageView_fragmentProfilePanelOneClient_btnBack"
+                    android:layout_alignParentRight="true"
+                    android:layout_alignParentTop="true"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginRight="@dimen/marginSurroundingStandard"
+                    app:srcCompat="@drawable/icon_back_black"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    tools:ignore="VectorDrawableCompat" />
+
+                <TextView
+                    android:layout_toLeftOf="@+id/imageView_fragmentProfilePanelOneClient_btnBack"
+                    style="@style/text_grey_x_large"
+                    android:gravity="center_vertical|center_horizontal"
+                    android:text="@string/fragmentProfilePanelOneClient_textView_titleFragment"
+                    android:padding="@dimen/marginCenterStandard"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+
+            </RelativeLayout>
+
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView_fragmentProfilePanelOneClient_btnTabEmailClient"
+                    app:cardCornerRadius="@dimen/cardView_radiusLow"
+                    app:cardBackgroundColor="@color/white"
+                    android:layout_marginVertical="@dimen/marginCenterStandard"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <TextView
+                        android:id="@+id/textView_fragmentProfilePanelOneClient_titleTabEmailClient"
+                        style="@style/text_grey_large"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="@string/fragmentProfilePanelOneClient_textView_titleTabEmailClient"
+                        android:padding="@dimen/marginCenterStandard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView_fragmentProfilePanelOneClient_btnTabInfoClient"
+                    app:cardCornerRadius="@dimen/cardView_radiusLow"
+                    app:cardBackgroundColor="@color/lightBlue_300"
+                    android:layout_marginVertical="@dimen/marginCenterStandard"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <TextView
+                        android:id="@+id/textView_fragmentProfilePanelOneClient_titleTabInfoClient"
+                        style="@style/text_grey_large"
+                        android:textColor="@color/white"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="@string/fragmentProfilePanelOneClient_textView_titleTabInfoClient"
+                        android:padding="@dimen/marginCenterStandard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+
+    <RelativeLayout
+        android:id="@+id/relativeLayout_fragmentProfilePanelOneClient_tabInfoClient"
+        android:layout_below="@+id/cardView_dialogFragmentChangePassword_toolBar"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ScrollView
+            android:layout_alignParentTop="true"
+            android:layout_above="@+id/cardView_fragmentProfilePanelOneClient_formBtn"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/textView_fragmentProfilePanelOneClient_titleInfoClient"
+                    android:layout_alignParentTop="true"
+                    android:layout_marginTop="@dimen/marginSurroundingStandard"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    android:textStyle="bold"
+                    android:text="@string/fragmentProfilePanelOneClient_textView_titleTabInfoClient"
+                    style="@style/text_grey_medium"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+
+                <LinearLayout
+                    android:layout_below="@+id/textView_fragmentProfilePanelOneClient_titleInfoClient"
+                    android:paddingBottom="@dimen/marginCenterStandard"
+                    android:orientation="vertical"
+                    android:background="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:text="@string/fragmentProfilePanelOneClient_textView_titleNameClient"
+                        style="@style/text_grey_medium"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <EditText
+                        android:id="@+id/editText_fragmentProfilePanelOneClient_valNameClient"
+                        style="@style/editText_gray_large"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:gravity="right"
+                        android:paddingLeft="50dp"
+                        android:hint="@string/fragmentProfilePanelOneClient_textView_titleNameClient"
+                        tools:ignore="TextFields" />
+
+
+                    <TextView
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:text="@string/fragmentProfilePanelOneClient_textView_titleFamilyClient"
+                        style="@style/text_grey_medium"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <EditText
+                        android:id="@+id/editText_fragmentProfilePanelOneClient_valFamilyClient"
+                        style="@style/editText_gray_large"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:gravity="right"
+                        android:paddingLeft="50dp"
+                        android:hint="@string/fragmentProfilePanelOneClient_textView_titleFamilyClient"
+                        tools:ignore="TextFields" />
+
+
+
+                    <TextView
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:text="@string/fragmentProfilePanelOneClient_textView_titleCodemeliClient"
+                        style="@style/text_grey_medium"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <EditText
+                        android:id="@+id/editText_fragmentProfilePanelOneClient_valCodeMeliClient"
+                        style="@style/editText_gray_large"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:gravity="left"
+                        android:paddingLeft="50dp"
+                        android:inputType="number"
+                        android:hint="@string/fragmentProfilePanelOneClient_textView_titleCodemeliClient"
+                        tools:ignore="TextFields" />
+
+
+
+
+                    <TextView
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:text="@string/fragmentProfilePanelOneClient_textView_titlePhoneClient"
+                        style="@style/text_grey_medium"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <EditText
+                        android:id="@+id/editText_fragmentProfilePanelOneClient_valPhoneClient"
+                        style="@style/editText_gray_large"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:gravity="left"
+                        android:paddingLeft="50dp"
+                        android:inputType="number"
+                        android:hint="@string/fragmentProfilePanelOneClient_textView_titlePhoneClient"
+                        tools:ignore="TextFields" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </ScrollView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardView_fragmentProfilePanelOneClient_formBtn"
+            android:layout_alignParentBottom="true"
+            android:layout_width="match_parent"
+            android:layout_height="?android:actionBarSize">
+
+            <include
+                android:layout_margin="@dimen/marginSurroundingStandard"
+                android:id="@+id/layout_fragmentProfilePanelOneClient_sendDataInfoClient"
+                layout="@layout/layout_button_submit"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+        </androidx.cardview.widget.CardView>
+
+    </RelativeLayout>
+
+
+    <RelativeLayout
+        android:id="@+id/relativeLayout_fragmentProfilePanelOneClient_tabEmailClient"
+        android:layout_below="@+id/cardView_dialogFragmentChangePassword_toolBar"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ScrollView
+            android:layout_alignParentTop="true"
+            android:layout_above="@+id/cardView_fragmentProfilePanelOneClient_formBtnSubmitEmail"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/textView_fragmentProfilePanelOneClient_descChangeEmail"
+                    android:layout_alignParentTop="true"
+                    android:layout_marginTop="@dimen/marginSurroundingStandard"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    android:textStyle="bold"
+                    android:text="@string/fragmentProfilePanelOneClient_textView_descChangeEmail"
+                    style="@style/text_grey_medium"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+                <LinearLayout
+                    android:paddingBottom="@dimen/marginCenterStandard"
+                    android:background="@color/white"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <TextView
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:text="@string/fragmentProfilePanelOneClient_textView_titleChangeEmail"
+                        style="@style/text_grey_medium"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <EditText
+                        android:id="@+id/editText_fragmentProfilePanelOneClient_valNewEmailClient"
+                        style="@style/editText_gray_large"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:gravity="left"
+                        android:paddingLeft="50dp"
+                        android:hint="@string/fragmentProfilePanelOneClient_textView_titleChangeEmail"
+                        tools:ignore="TextFields" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </ScrollView>
+
+
+
+
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardView_fragmentProfilePanelOneClient_formBtnSubmitEmail"
+            android:layout_alignParentBottom="true"
+            android:layout_width="match_parent"
+            android:layout_height="?android:actionBarSize">
+
+            <include
+                android:layout_margin="@dimen/marginSurroundingStandard"
+                android:id="@+id/layout_fragmentProfilePanelOneClient_sendSendNewEmailClient"
+                layout="@layout/layout_button_submit"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+        </androidx.cardview.widget.CardView>
+
+
+    </RelativeLayout>
+
+
+    <include
+        android:id="@+id/layout_fragmentProfilePanelOneClient_checkNet"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentBottom="true"
+        layout="@layout/layout_loading_data"
+        android:layout_width="match_parent"
+        android:translationZ="2dp"
+        android:layout_height="match_parent"/>
+
+
+</RelativeLayout>

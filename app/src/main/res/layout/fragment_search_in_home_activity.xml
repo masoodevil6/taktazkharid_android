@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:minWidth="1000px"
+    android:minHeight="600px"
+    android:background="@color/grey_100"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_fragmentSearch_formSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layoutDirection="rtl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+
+            <ImageView
+                android:id="@+id/imageView_fragmentSearch_iconBack"
+                app:srcCompat="@drawable/icon_back_black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginRight="@dimen/marginCenterStandard"
+                android:layout_marginLeft="@dimen/marginCenterStandard"
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                tools:ignore="VectorDrawableCompat" />
+
+            <LinearLayout
+                style="@style/editText_gray_large"
+                android:layoutDirection="rtl"
+                android:layout_marginTop="@dimen/marginCenterStandard"
+                android:layout_marginBottom="@dimen/marginCenterStandard"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    app:srcCompat="@drawable/icon_search_black"
+                    android:layout_marginRight="@dimen/marginDoubleSurroundingStandard"
+                    android:layout_marginTop="@dimen/marginCenterStandard"
+                    android:layout_marginBottom="@dimen/marginCenterStandard"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:ignore="VectorDrawableCompat" />
+
+                <EditText
+                    android:id="@+id/editText_fragmentSearch_searcher"
+                    android:layoutDirection="rtl"
+                    style="@style/editText_gray_large"
+                    android:imeOptions="actionSearch"
+                    android:textColorHint="@color/grey_500"
+                    android:background="@null"
+                    android:paddingRight="@dimen/marginSurroundingStandard"
+                    android:paddingLeft="@dimen/marginSurroundingStandard"
+                    android:layout_marginRight="@dimen/marginDoubleSurroundingStandard"
+                    android:layout_marginTop="@dimen/marginCenterStandard"
+                    android:layout_marginBottom="@dimen/marginCenterStandard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/fragmentSearch_editText_searcher" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_below="@+id/cardView_fragmentSearch_formSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true"
+        android:layout_marginBottom="@dimen/marginSurroundingStandard">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView_fragmentSearch_listSearchHistory"
+                android:layout_gravity="right"
+                android:layoutDirection="rtl"
+                android:layout_marginTop="@dimen/marginCenterStandard"
+                android:layout_marginBottom="@dimen/marginCenterStandard"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+
+
+            <LinearLayout
+                android:id="@+id/linearLayout_fragmentSearch_resultSearch"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RelativeLayout
+                    android:id="@+id/relativeLayout_fragmentSearch_resultProductSearch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:id="@+id/imageView_fragmentSearch_iconTitleSearchProduct"
+                        app:srcCompat="@drawable/icon_search_black"
+                        android:layout_alignParentRight="true"
+                        android:layout_alignParentTop="true"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:layout_marginTop="@dimen/marginSurroundingStandard"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:ignore="VectorDrawableCompat" />
+
+                    <TextView
+                        android:id="@+id/textView_fragmentSearch_titleSearchProduct"
+                        android:layout_alignParentTop="true"
+                        android:layout_toLeftOf="@+id/imageView_fragmentSearch_iconTitleSearchProduct"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:layout_marginTop="@dimen/marginSurroundingStandard"
+                        android:layoutDirection="rtl"
+                        android:text="@string/fragmentSearch_textView_titleSearchProduct"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <View
+                        android:layout_below="@+id/textView_fragmentSearch_titleSearchProduct"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        style="@style/line_separately"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:layout_marginLeft="@dimen/marginSurroundingStandard"/>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerView_fragmentSearch_listProductSearch"
+                        android:layout_below="@+id/textView_fragmentSearch_titleSearchProduct"
+                        android:layout_alignParentLeft="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="right"
+                        android:layoutDirection="rtl"
+                        android:layout_marginTop="@dimen/marginCenterStandard"
+                        android:layout_marginBottom="@dimen/marginCenterStandard"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/relativeLayout_fragmentSearch_resultBrandSearch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+
+                    <ImageView
+                        android:id="@+id/imageView_fragmentSearch_iconTitleSearchBrand"
+                        android:layout_alignParentTop="true"
+                        app:srcCompat="@drawable/icon_search_black"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:layout_marginTop="@dimen/marginSurroundingStandard"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:ignore="VectorDrawableCompat" />
+
+                    <TextView
+                        android:id="@+id/textView_fragmentSearch_titleSearchBrand"
+                        android:layout_alignParentTop="true"
+                        android:layout_toLeftOf="@+id/imageView_fragmentSearch_iconTitleSearchBrand"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:layout_marginTop="@dimen/marginSurroundingStandard"
+                        android:layoutDirection="rtl"
+                        android:text="@string/fragmentSearch_textView_titleSearchBrand"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <View
+                        android:layout_below="@+id/textView_fragmentSearch_titleSearchBrand"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        style="@style/line_separately"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:layout_marginLeft="@dimen/marginSurroundingStandard"/>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerView_fragmentSearch_listBrand"
+                        android:layout_below="@+id/textView_fragmentSearch_titleSearchBrand"
+                        android:layout_alignParentLeft="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="right"
+                        android:layoutDirection="rtl"
+                        android:layout_marginTop="@dimen/marginCenterStandard"
+                        android:layout_marginBottom="@dimen/marginCenterStandard"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/relativeLayout_fragmentSearch_resultCategorySearch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+
+                    <ImageView
+                        android:id="@+id/imageView_fragmentSearch_iconTitleSearchCategory"
+                        android:layout_alignParentTop="true"
+                        app:srcCompat="@drawable/icon_search_black"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:layout_marginTop="@dimen/marginSurroundingStandard"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:ignore="VectorDrawableCompat" />
+
+                    <TextView
+                        android:id="@+id/textView_fragmentSearch_titleSearchCategory"
+                        android:layout_alignParentTop="true"
+                        android:layout_toLeftOf="@+id/imageView_fragmentSearch_iconTitleSearchCategory"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:layout_marginTop="@dimen/marginSurroundingStandard"
+                        android:layoutDirection="rtl"
+                        android:text="@string/fragmentSearch_textView_titleSearchCategory"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <View
+                        android:layout_below="@+id/textView_fragmentSearch_titleSearchCategory"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        style="@style/line_separately"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:layout_marginLeft="@dimen/marginSurroundingStandard"/>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerView_fragmentSearch_listCategory"
+                        android:layout_below="@+id/textView_fragmentSearch_titleSearchCategory"
+                        android:layout_alignParentLeft="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_gravity="right"
+                        android:layoutDirection="rtl"
+                        android:layout_marginTop="@dimen/marginCenterStandard"
+                        android:layout_marginBottom="@dimen/marginCenterStandard"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </RelativeLayout>
+
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                android:id="@+id/linearLayout_fragmentSearch_notExistResultSearch"
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/marginDoubleSurroundingStandard">
+
+                <ImageView
+                    app:srcCompat="@drawable/icon_not_exist_search_black"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:layout_gravity="center"
+                    tools:ignore="VectorDrawableCompat"
+                    android:layout_marginTop="@dimen/marginSurroundingStandard"/>
+
+                <TextView
+                    android:text="@string/fragmentSearch_textView_notExistResult"
+                    android:layout_gravity="center"
+                    style="@style/text_grey_large"
+                    android:layout_marginTop="@dimen/marginSurroundingStandard"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+            </LinearLayout>
+
+
+
+
+        </LinearLayout>
+
+
+
+    </androidx.core.widget.NestedScrollView>
+
+
+
+
+
+    <include
+        android:id="@+id/layout_fragmentSearchData_checkNet"
+        android:layout_below="@+id/cardView_fragmentSearch_formSearch"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentBottom="true"
+        layout="@layout/layout_loading_data"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</RelativeLayout>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_dialogFragmentMoreDataProduct_btnShowChartPriceProduct"
+        android:layout_margin="@dimen/marginSurroundingStandard"
+        app:cardBackgroundColor="@color/grey_100"
+        android:clickable="true"
+        android:foreground="?android:selectableItemBackground"
+        app:cardCornerRadius="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layoutDirection="rtl"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_marginTop="@dimen/marginCenterStandard"
+                android:layout_marginBottom="@dimen/marginCenterStandard"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_chart_price_black"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                android:gravity="center"
+                android:text="@string/productActivity_textView_btnShowChartPriceProduct"
+                style="@style/text_grey_large"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"/>
+
+            <ImageView
+                android:layout_marginTop="@dimen/marginCenterStandard"
+                android:layout_marginBottom="@dimen/marginCenterStandard"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                android:rotation="180"
+                app:srcCompat="@drawable/icon_arrow_left_black"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                tools:ignore="VectorDrawableCompat" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <View
+        style="@style/line_shine_separately"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"/>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_dialogFragmentMoreDataProduct_btnShowComparisionProducts"
+        android:layout_margin="@dimen/marginSurroundingStandard"
+        app:cardBackgroundColor="@color/grey_100"
+        android:clickable="true"
+        android:foreground="?android:selectableItemBackground"
+        app:cardCornerRadius="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layoutDirection="rtl"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_marginTop="@dimen/marginCenterStandard"
+                android:layout_marginBottom="@dimen/marginCenterStandard"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_comprasion_black"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                android:gravity="center"
+                android:text="@string/productActivity_textView_btnShowComparisionProducts"
+                style="@style/text_grey_large"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"/>
+
+            <ImageView
+                android:layout_marginTop="@dimen/marginCenterStandard"
+                android:layout_marginBottom="@dimen/marginCenterStandard"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_arrow_left_black"
+                android:rotation="180"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                tools:ignore="VectorDrawableCompat" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <View
+        style="@style/line_shine_separately"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"/>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_dialogFragmentMoreDataProduct_btnShareThisProduct"
+        android:layout_margin="@dimen/marginSurroundingStandard"
+        app:cardBackgroundColor="@color/grey_100"
+        android:clickable="true"
+        android:foreground="?android:selectableItemBackground"
+        app:cardCornerRadius="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layoutDirection="rtl"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_marginTop="@dimen/marginCenterStandard"
+                android:layout_marginBottom="@dimen/marginCenterStandard"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_share_black"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                android:gravity="center"
+                android:text="@string/productActivity_textView_btnShareThisProduct"
+                style="@style/text_grey_large"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"/>
+
+            <ImageView
+                android:layout_marginTop="@dimen/marginCenterStandard"
+                android:layout_marginBottom="@dimen/marginCenterStandard"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_arrow_left_black"
+                android:rotation="180"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                tools:ignore="VectorDrawableCompat" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+</LinearLayout>

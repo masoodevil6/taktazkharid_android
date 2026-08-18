@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    android:id="@+id/cardView_recyclerViewListArticleFavorites_itemArticle"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginVertical="@dimen/marginCenterStandard"
+    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="@dimen/cardView_radiusMedium"
+    android:clickable="true"
+    android:foreground="?android:selectableItemBackground"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_margin="@dimen/marginCenterStandard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imageView_recyclerViewListArticleFavorites_imgArticle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListArticleFavorites_titleArticle"
+            android:layout_below="@+id/imageView_recyclerViewListArticleFavorites_imgArticle"
+            android:layout_gravity="center"
+            android:layout_margin="@dimen/marginCenterStandard"
+            android:ellipsize="end"
+            android:gravity="center"
+            tools:text="asd1 asd2 asd2 asd3"
+            style="@style/text_blue_medium"
+            android:minLines="1"
+            android:maxLines="1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:layout_below="@+id/textView_recyclerViewListArticleFavorites_titleArticle"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            style="@style/line_shine_separately"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListArticleFavorites_timePublishArticle"
+            android:layout_below="@+id/textView_recyclerViewListArticleFavorites_titleArticle"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:layout_marginHorizontal="@dimen/marginMidForm"
+            android:gravity="right"
+            tools:text="شسیشسی"
+            style="@style/text_grey_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListArticleFavorites_descArticle"
+            android:layout_below="@+id/textView_recyclerViewListArticleFavorites_timePublishArticle"
+            android:layout_margin="@dimen/marginCenterStandard"
+            android:ellipsize="end"
+            android:gravity="right"
+            tools:text="شسیشسی"
+            style="@style/text_grey_medium"
+            android:minLines="1"
+            android:maxLines="3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardView_recyclerViewListArticleFavorites_deleteArticle"
+            android:layout_below="@+id/textView_recyclerViewListArticleFavorites_descArticle"
+            app:cardBackgroundColor="@color/red_400"
+            app:cardCornerRadius="@dimen/cardView_radiusLow"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:clickable="true"
+            android:foreground="?android:selectableItemBackground"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_margin="@dimen/marginCenterStandard"
+                android:gravity="center"
+                android:text="@string/recyclerViewListArticleFavorites_textView_btnDeleteItemArticle"
+                android:textStyle="bold"
+                style="@style/text_white_medium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </androidx.cardview.widget.CardView>
+
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

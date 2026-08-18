@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:cardBackgroundColor="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        style="@style/editText_gray_large"
+        android:layoutDirection="rtl"
+        android:layout_marginTop="@dimen/marginCenterStandard"
+        android:layout_marginBottom="@dimen/marginCenterStandard"
+        android:layout_marginRight="@dimen/marginSurroundingStandard"
+        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            app:srcCompat="@drawable/icon_search_black"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:ignore="VectorDrawableCompat" />
+
+        <TextView
+            style="@style/text_grey_large"
+            android:text="@string/leftEditTextSearch"
+            android:layout_marginRight="@dimen/marginDoubleSurroundingStandard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            style="@style/text_red_large"
+            android:text="@string/rightEditTextSearch"
+            android:textStyle="bold"
+            android:layout_marginRight="@dimen/marginSurroundingStandard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

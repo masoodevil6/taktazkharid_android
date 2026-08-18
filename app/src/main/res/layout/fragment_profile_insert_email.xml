@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/asd"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <ImageView
+        android:id="@+id/imageView_fragmentProfileActivity_logo"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="150dp"
+        android:src="@drawable/logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+
+
+    <LinearLayout
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:background="@color/white"
+        android:orientation="vertical"
+        android:paddingBottom="40dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginLeft="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            style="@style/text_grey_medium"
+            android:text="@string/fragmentProfile_titleText_insertEmail"
+            android:justificationMode="inter_word"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/editText_fragmentProfile_clientEmail"
+            style="@style/editText_gray_large"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginRight="16dp"
+            android:drawableLeft="@drawable/icon_email_black"
+            android:hint="@string/fragmentProfile_editText_hintInsertEmail" />
+
+
+        <include
+            android:id="@+id/layout_fragmentSendEmail"
+            layout="@layout/layout_button_submit"/>
+
+        <View
+            android:background="@color/grey_700"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            style="@style/line_separately"/>
+
+        <TextView
+            android:textAlignment="center"
+            android:textColorLink="@color/black"
+            android:text="@string/fragmentProfile_textView_stateLogin"
+            android:id="@+id/TextView_fragmentProfile_textStateLogin"
+            android:textDirection="rtl"
+            style="@style/text_grey_low"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginRight="16dp" />
+
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <integer name="minRangePriceSearchProduct">10</integer>
+    <integer name="maxRangePriceSearchProduct">30000</integer>
+
+    <array name="initialRangePriceSearchProduct">
+        <item>@integer/minRangePriceSearchProduct</item>
+        <item>@integer/maxRangePriceSearchProduct</item>
+    </array>
+
+</resources>

@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:layout_marginTop="@dimen/marginCenterStandard"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <LinearLayout
+        android:id="@+id/linearLayout_layoutStatusOrderClient_statusOrderDisable"
+        android:visibility="gone"
+        android:background="@color/red_400"
+        android:orientation="horizontal"
+        android:layoutDirection="rtl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.cardview.widget.CardView
+            android:layout_marginRight="@dimen/marginForm"
+            android:layout_marginVertical="@dimen/marginSurroundingStandard"
+            app:cardCornerRadius="@dimen/cardView_radiusMedium"
+            app:cardBackgroundColor="@color/white"
+            android:layout_width="40dp"
+            android:layout_height="40dp">
+
+            <ImageView
+                android:layout_gravity="center"
+                app:srcCompat="@drawable/icon_close_black"
+                android:layout_width="40dp"
+                android:layout_height="40dp"/>
+
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:text="@string/layoutStatusOrderClient_textView_titleCancelOrder"
+            android:layout_marginVertical="@dimen/marginMidForm"
+            style="@style/text_white_large"
+            android:background="@color/black"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+
+
+    <LinearLayout
+        android:id="@+id/linearLayout_layoutStatusOrderClient_statusOrderEnable"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <LinearLayout
+                android:id="@+id/linearLayout_layoutStatusOrderClient_lineVerticalNewOrder"
+                android:layout_marginRight="@dimen/marginForm"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentTop="true"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent">
+
+                <View
+                    android:layout_weight="1"
+                    android:layout_width="2dp"
+                    android:layout_height="0dp"/>
+
+                <View
+                    android:id="@+id/view_layoutStatusOrderClient_lineHorizontalBottomNewOrder"
+                    android:background="@color/black"
+                    android:layout_weight="1.1"
+                    android:layout_width="2dp"
+                    android:layout_height="0dp"/>
+
+            </LinearLayout>
+
+
+            <View
+                android:id="@+id/view_layoutStatusOrderClient_lineHorizontalNewOrder"
+                android:layout_toLeftOf="@+id/linearLayout_layoutStatusOrderClient_lineVerticalNewOrder"
+                android:background="@color/lightBlue_500"
+                android:layout_centerVertical="true"
+                android:layout_width="100dp"
+                android:layout_height="2dp"/>
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView_layoutStatusOrderClient_formIconNewOrder"
+                android:layout_toLeftOf="@+id/view_layoutStatusOrderClient_lineHorizontalNewOrder"
+                android:layout_centerVertical="true"
+                app:cardCornerRadius="50dp"
+                android:outlineAmbientShadowColor="@color/black"
+                android:outlineSpotShadowColor="@color/black"
+                app:cardBackgroundColor="@color/lightBlue_300"
+                android:layout_width="40dp"
+                android:layout_height="40dp">
+
+                <ImageView
+                    android:layout_gravity="center"
+                    app:srcCompat="@drawable/icon_basket_black"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"/>
+
+            </androidx.cardview.widget.CardView>
+
+
+            <TextView
+                android:id="@+id/textView_layoutStatusOrderClient_titleNewOrder"
+                android:layout_toLeftOf="@+id/cardView_layoutStatusOrderClient_formIconNewOrder"
+                android:text="@string/layoutStatusOrderClient_textView_titleNewOrder"
+                android:layout_marginRight="@dimen/marginForm"
+                style="@style/text_grey_large"
+                android:textColor="@color/lightBlue_500"
+                android:layout_centerVertical="true"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <LinearLayout
+                android:id="@+id/linearLayout_layoutStatusOrderClient_lineVerticalProcess"
+                android:layout_marginRight="@dimen/marginForm"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentTop="true"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent">
+
+                <View
+                    android:id="@+id/view_layoutStatusOrderClient_lineHorizontalTopProcess"
+                    android:background="@color/black"
+                    android:layout_weight="1"
+                    android:layout_width="2dp"
+                    android:layout_height="0dp"/>
+
+                <View
+                    android:id="@+id/view_layoutStatusOrderClient_lineHorizontalBottomProcess"
+                    android:background="@color/black"
+                    android:layout_weight="1"
+                    android:layout_width="2dp"
+                    android:layout_height="0dp"/>
+
+            </LinearLayout>
+
+
+            <View
+                android:id="@+id/view_layoutStatusOrderClient_lineHorizontalProcess"
+                android:layout_toLeftOf="@+id/linearLayout_layoutStatusOrderClient_lineVerticalProcess"
+                android:background="@color/black"
+                android:layout_centerVertical="true"
+                android:layout_width="100dp"
+                android:layout_height="2dp"/>
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView_layoutStatusOrderClient_formIconProcess"
+                android:layout_toLeftOf="@+id/view_layoutStatusOrderClient_lineHorizontalProcess"
+                android:layout_centerVertical="true"
+                app:cardCornerRadius="50dp"
+                android:outlineAmbientShadowColor="@color/black"
+                android:outlineSpotShadowColor="@color/black"
+                android:layout_width="40dp"
+                android:layout_height="40dp">
+
+                <ImageView
+                    android:layout_gravity="center"
+                    app:srcCompat="@drawable/icon_search_black"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"/>
+
+            </androidx.cardview.widget.CardView>
+
+
+            <TextView
+                android:id="@+id/textView_layoutStatusOrderClient_titleProcess"
+                android:layout_toLeftOf="@+id/cardView_layoutStatusOrderClient_formIconProcess"
+                android:text="@string/layoutStatusOrderClient_textView_titleProcessOrder"
+                android:layout_marginRight="@dimen/marginForm"
+                style="@style/text_grey_large"
+                android:layout_centerVertical="true"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <LinearLayout
+                android:id="@+id/linearLayout_layoutStatusOrderClient_lineVerticalPost"
+                android:layout_marginRight="@dimen/marginForm"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentTop="true"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent">
+
+                <View
+                    android:id="@+id/view_layoutStatusOrderClient_lineHorizontalTopPost"
+                    android:background="@color/black"
+                    android:layout_weight="1"
+                    android:layout_width="2dp"
+                    android:layout_height="0dp"/>
+
+                <View
+                    android:id="@+id/view_layoutStatusOrderClient_lineHorizontalBottomPost"
+                    android:background="@color/black"
+                    android:layout_weight="1"
+                    android:layout_width="2dp"
+                    android:layout_height="0dp"/>
+
+            </LinearLayout>
+
+
+            <View
+                android:id="@+id/view_layoutStatusOrderClient_lineHorizontalPost"
+                android:layout_toLeftOf="@+id/linearLayout_layoutStatusOrderClient_lineVerticalPost"
+                android:background="@color/black"
+                android:layout_centerVertical="true"
+                android:layout_width="100dp"
+                android:layout_height="2dp"/>
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView_layoutStatusOrderClient_formIconPost"
+                android:layout_toLeftOf="@+id/view_layoutStatusOrderClient_lineHorizontalPost"
+                android:layout_centerVertical="true"
+                app:cardCornerRadius="50dp"
+                android:outlineAmbientShadowColor="@color/black"
+                android:outlineSpotShadowColor="@color/black"
+                android:layout_width="40dp"
+                android:layout_height="40dp">
+
+                <ImageView
+                    android:layout_gravity="center"
+                    app:srcCompat="@drawable/icon_post_express"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"/>
+
+            </androidx.cardview.widget.CardView>
+
+
+            <TextView
+                android:id="@+id/textView_layoutStatusOrderClient_titlePost"
+                android:layout_toLeftOf="@+id/cardView_layoutStatusOrderClient_formIconPost"
+                android:text="@string/layoutStatusOrderClient_textView_titlePostOrder"
+                android:layout_marginRight="@dimen/marginForm"
+                style="@style/text_grey_large"
+                android:layout_centerVertical="true"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <LinearLayout
+                android:id="@+id/linearLayout_layoutStatusOrderClient_lineVerticalEndPost"
+                android:layout_marginRight="@dimen/marginForm"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentTop="true"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent">
+
+                <View
+                    android:id="@+id/view_layoutStatusOrderClient_lineHorizontalTopEndPost"
+                    android:background="@color/black"
+                    android:layout_weight="1.1"
+                    android:layout_width="2dp"
+                    android:layout_height="0dp"/>
+
+                <View
+                    android:layout_weight="1"
+                    android:layout_width="2dp"
+                    android:layout_height="0dp"/>
+
+            </LinearLayout>
+
+
+            <View
+                android:id="@+id/view_layoutStatusOrderClient_lineHorizontalEndPost"
+                android:layout_toLeftOf="@+id/linearLayout_layoutStatusOrderClient_lineVerticalEndPost"
+                android:background="@color/black"
+                android:layout_centerVertical="true"
+                android:layout_width="100dp"
+                android:layout_height="2dp"/>
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView_layoutStatusOrderClient_formIconEndPost"
+                android:layout_toLeftOf="@+id/view_layoutStatusOrderClient_lineHorizontalEndPost"
+                android:layout_centerVertical="true"
+                app:cardCornerRadius="50dp"
+                android:outlineAmbientShadowColor="@color/black"
+                android:outlineSpotShadowColor="@color/black"
+                android:layout_width="40dp"
+                android:layout_height="40dp">
+
+                <ImageView
+                    android:layout_gravity="center"
+                    app:srcCompat="@drawable/icon_complete_black"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"/>
+
+            </androidx.cardview.widget.CardView>
+
+
+            <TextView
+                android:id="@+id/textView_layoutStatusOrderClient_titleEndPost"
+                android:layout_toLeftOf="@+id/cardView_layoutStatusOrderClient_formIconEndPost"
+                android:text="@string/layoutStatusOrderClient_textView_titleEndPostOrder"
+                android:layout_marginRight="@dimen/marginForm"
+                style="@style/text_grey_large"
+                android:layout_centerVertical="true"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+
+        </RelativeLayout>
+
+
+    </LinearLayout>
+
+
+</LinearLayout>

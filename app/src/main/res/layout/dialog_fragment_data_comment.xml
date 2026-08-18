@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:background="@color/white"
+        android:layout_gravity="top"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            app:layout_scrollFlags="enterAlways"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize">
+
+
+            <ImageView
+                android:id="@+id/imageView_fragmentDialogComment_btnBack"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_back_black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                tools:ignore="VectorDrawableCompat" />
+
+            <ImageView
+                android:id="@+id/imageView_fragmentDialogComment_btnFilterComment"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_filter_sort_black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                tools:ignore="VectorDrawableCompat" />
+
+
+            <TextView
+                android:layout_toLeftOf="@+id/imageView_fragmentDialogComment_btnBack"
+                android:layout_toRightOf="@+id/imageView_fragmentDialogComment_btnFilterComment"
+                style="@style/text_grey_x_large"
+                android:gravity="center"
+                android:text="@string/productActivity_textView_titleCommentUsers"
+                android:padding="@dimen/marginCenterStandard"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"/>
+
+        </RelativeLayout>
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+
+    <RelativeLayout
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"
+        android:orientation="vertical"
+        android:background="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/scrollView_fragmentDialogComment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:id="@+id/linearLayout_fragmentDialogComment_formParams"
+                    android:background="@color/white"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:layout_marginTop="@dimen/marginCenterStandard"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        style="@style/text_grey_large"
+                        android:layout_gravity="right"
+                        android:textStyle="bold"
+                        android:text="@string/productActivity_textView_listComment_titleParams"
+                        android:padding="@dimen/marginCenterStandard"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"/>
+
+                    <View
+                        style="@style/line_separately"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"/>
+
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerView_fragmentDialogComment_listParams"
+                        app:layout_behavior="@string/appbar_scrolling_view_behavior"
+                        android:layout_marginTop="@dimen/marginCenterStandard"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                        android:layout_marginBottom="@dimen/marginCenterStandard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+
+                <View
+                    android:background="@color/grey_200"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/marginForm"/>
+
+                <TextView
+                    android:layout_marginTop="@dimen/marginCenterStandard"
+                    android:layout_marginRight="@dimen/marginSurroundingStandard"
+                    style="@style/text_grey_large"
+                    android:layout_gravity="right"
+                    android:textStyle="bold"
+                    android:text="@string/productActivity_textView_listComment_sortOne"
+                    android:padding="@dimen/marginCenterStandard"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"/>
+
+                <View
+                    style="@style/line_separately"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerView_fragmentDialogComment_listComment"
+                    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+                    android:layout_marginTop="@dimen/marginCenterStandard"
+                    android:layout_marginRight="@dimen/marginSurroundingStandard"
+                    android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                    android:layout_marginBottom="@dimen/marginCenterStandard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+
+        <include
+            android:id="@+id/layout_fragmentDialogComment_checkNet"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentBottom="true"
+            layout="@layout/layout_loading_data"
+            android:layout_width="match_parent"
+            android:translationZ="2dp"
+            android:layout_height="match_parent"/>
+
+
+    </RelativeLayout>
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

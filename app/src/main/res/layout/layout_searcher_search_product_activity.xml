@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layout_searchProductActivity_formTool"
+    app:contentInsetLeft="0dp"
+    app:contentInsetStart="0dp"
+    app:layout_scrollFlags="scroll|enterAlways"
+    android:orientation="vertical"
+    android:layoutDirection="rtl"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imageView_searchProductActivity_iconBack"
+            app:srcCompat="@drawable/icon_back_black"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginRight="@dimen/marginCenterStandard"
+            android:layout_marginLeft="@dimen/marginCenterStandard"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            tools:ignore="VectorDrawableCompat" />
+
+        <LinearLayout
+            android:id="@+id/layout_searchProductActivity_searcher"
+            style="@style/editText_gray_large"
+            android:layoutDirection="rtl"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginRight="@dimen/marginSurroundingStandard"
+            android:layout_marginLeft="@dimen/marginSurroundingStandard"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                app:srcCompat="@drawable/icon_search_black"
+                android:layout_marginRight="@dimen/marginDoubleSurroundingStandard"
+                android:layout_marginTop="@dimen/marginCenterStandard"
+                android:layout_marginBottom="@dimen/marginCenterStandard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:ignore="VectorDrawableCompat" />
+
+            <LinearLayout
+                android:id="@+id/layout_searchProductActivity_OffFocusSearcher"
+                android:textDirection="rtl"
+                android:layout_gravity="center"
+                android:orientation="horizontal"
+                android:layout_marginTop="@dimen/marginCenterStandard"
+                android:layout_marginBottom="@dimen/marginCenterStandard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+
+                <TextView
+                    style="@style/text_grey_large"
+                    android:text="@string/leftEditTextSearch"
+                    android:layout_marginRight="@dimen/marginDoubleSurroundingStandard"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    style="@style/text_red_large"
+                    android:text="@string/rightEditTextSearch"
+                    android:textStyle="bold"
+                    android:layout_marginRight="@dimen/marginSurroundingStandard"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/editText_searchProductActivity_searcher"
+                android:visibility="gone"
+                android:layoutDirection="rtl"
+                style="@style/editText_gray_large"
+                android:imeOptions="actionSearch"
+                android:textColorHint="@color/grey_500"
+                android:background="@null"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/marginCenterStandard"
+                android:layout_marginBottom="@dimen/marginCenterStandard"
+                android:layout_marginRight="@dimen/marginDoubleSurroundingStandard"
+                android:paddingRight="@dimen/marginSurroundingStandard"
+                android:paddingLeft="@dimen/marginSurroundingStandard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/searchProductActivity_editText_hintSearch" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:textDirection="rtl"
+        android:layout_marginTop="@dimen/marginCenterStandard"
+        android:layout_marginRight="@dimen/marginSurroundingStandard"
+        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/layout_searchProductActivity_btnFilter"
+            android:orientation="horizontal"
+            android:textDirection="rtl"
+            android:gravity="center"
+            android:clickable="true"
+            android:foreground="?android:selectableItemBackground"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                app:srcCompat="@drawable/icon_filter_black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginRight="@dimen/marginCenterStandard"
+                android:layout_marginLeft="@dimen/marginCenterStandard"
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                android:layout_marginBottom="@dimen/marginSurroundingStandard"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                android:layout_marginRight="@dimen/marginCenterStandard"
+                android:layout_marginLeft="@dimen/marginCenterStandard"
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                android:layout_marginBottom="@dimen/marginSurroundingStandard"
+                android:text="@string/searchProductActivity_textView_titleFilter"
+                style="@style/text_grey_large"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_searchProductActivity_sort"
+            android:orientation="horizontal"
+            android:textDirection="rtl"
+            android:gravity="center"
+            android:clickable="true"
+            android:foreground="?android:selectableItemBackground"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/imageView_searchProductActivity_iconSort"
+                app:srcCompat="@drawable/icon_sort_black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginRight="@dimen/marginCenterStandard"
+                android:layout_marginLeft="@dimen/marginCenterStandard"
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                android:layout_marginBottom="@dimen/marginSurroundingStandard"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                android:id="@+id/textView_searchProductActivity_titleSort"
+                android:layout_marginRight="@dimen/marginCenterStandard"
+                android:layout_marginLeft="@dimen/marginCenterStandard"
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                android:layout_marginBottom="@dimen/marginSurroundingStandard"
+                android:text="@string/searchProductActivity_textView_titleSortDefault"
+                style="@style/text_grey_large"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+
+</LinearLayout>

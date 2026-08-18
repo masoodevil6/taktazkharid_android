@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:background="@color/white"
+        android:layout_gravity="top"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            app:layout_scrollFlags="enterAlways"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize">
+
+
+            <ImageView
+                android:id="@+id/imageView_fragmentDialogSurveyProduct_btnBack"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_back_black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                android:layout_toLeftOf="@+id/imageView_fragmentDialogSurveyProduct_btnBack"
+                android:layout_alignParentLeft="true"
+                style="@style/text_grey_x_large"
+                android:gravity="center"
+                android:text="@string/productActivity_textView_titleDialogSurveyProduct"
+                android:padding="@dimen/marginCenterStandard"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"/>
+
+        </RelativeLayout>
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+
+    <RelativeLayout
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"
+        android:orientation="vertical"
+        android:background="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_marginBottom="?attr/actionBarSize"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/textView_fragmentDialogSurveyProduct_titleCategorySurvey"
+                    android:gravity="center"
+                    style="@style/text_blue_medium"
+                    tools:text="asd"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerView_fragmentDialogSurveyProduct_listQuestionSurvey"
+                    android:layout_below="@+id/textView_fragmentDialogSurveyProduct_titleCategorySurvey"
+                    android:layout_alignParentRight="true"
+                    android:layout_alignParentLeft="true"
+                    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+                    android:layoutDirection="rtl"
+                    android:layout_marginTop="@dimen/marginSurroundingStandard"
+                    android:layout_marginRight="@dimen/marginSurroundingStandard"
+                    android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                    android:layout_marginBottom="@dimen/marginCenterStandard"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+
+
+
+
+
+
+
+        <androidx.cardview.widget.CardView
+            app:cardElevation="@dimen/marginDoubleSurroundingStandard"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize">
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView_fragmentDialogSurveyProduct_btnSubmitSurvey"
+                android:clickable="true"
+                android:foreground="?android:selectableItemBackground"
+                app:cardBackgroundColor="@color/lightBlue_500"
+                app:cardCornerRadius="10dp"
+                android:layout_margin="@dimen/marginSurroundingStandard"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:text="@string/productActivity_textView_btnSubmitSurveyProduct"
+                    style="@style/text_white_x_large"
+                    android:gravity="center"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+
+            </androidx.cardview.widget.CardView>
+
+
+        </androidx.cardview.widget.CardView>
+
+
+
+
+        <include
+            android:id="@+id/layout_fragmentDialogSurveyProduct_checkNet"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentBottom="true"
+            layout="@layout/layout_loading_data"
+            android:layout_width="match_parent"
+            android:translationZ="2dp"
+            android:layout_height="match_parent"/>
+
+
+    </RelativeLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

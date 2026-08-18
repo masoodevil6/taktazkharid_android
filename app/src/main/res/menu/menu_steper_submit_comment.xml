@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:icon="@drawable/icon_comment_black"
+        android:id="@+id/stepOneSubmitComment"
+        android:title="@string/commentProductActivity_textView_stepOneSubComment" />
+
+    <item android:icon="@drawable/icon_upload_black"
+        android:id="@+id/stepTwoSubmitComment"
+        android:title="@string/commentProductActivity_textView_stepTwoSubComment" />
+
+    <item android:icon="@drawable/icon_finish_black"
+        android:id="@+id/stepThreeSubmitComment"
+        android:title="@string/commentProductActivity_textView_stepThreeSubComment" />
+
+</menu>

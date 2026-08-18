@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    android:id="@+id/cardView_recyclerViewListCategoryFavoritesProduct_itemCategory"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="@dimen/cardView_radiusMedium"
+    android:clickable="true"
+    android:foreground="?android:selectableItemBackground"
+    android:layout_marginVertical="@dimen/marginCenterStandard"
+    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <TextView
+        android:id="@+id/textView_recyclerViewListCategoryFavoritesProduct_titleItemCategory"
+        tools:text="نام دسته بندی"
+        style="@style/text_grey_medium"
+        android:paddingVertical="@dimen/marginCenterStandard"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</androidx.cardview.widget.CardView>

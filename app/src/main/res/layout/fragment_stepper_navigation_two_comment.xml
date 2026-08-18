@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_fragmentStepperNavigationTwo_choosePic"
+        android:layout_margin="@dimen/marginForm"
+        app:cardCornerRadius="@dimen/cardView_radiusMedium"
+        app:cardBackgroundColor="@color/lightBlue_300"
+        android:clickable="true"
+        android:foreground="?android:selectableItemBackground"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="@string/commentProductActivity_textView_btnChoosePicUpload"
+            android:paddingVertical="@dimen/marginSurroundingStandard"
+            style="@style/text_white_large"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </androidx.cardview.widget.CardView>
+
+
+
+    <TextView
+        android:id="@+id/textView_fragmentStepperNavigationTwo_titlePic"
+        android:layout_below="@+id/cardView_fragmentStepperNavigationTwo_choosePic"
+        android:gravity="center"
+        android:text="@string/commentProductActivity_textView_titleListPicChoose"
+        android:background="@color/grey_700"
+        style="@style/text_white_medium"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView_fragmentStepperNavigationTwo_listPic"
+        android:layout_below="@+id/textView_fragmentStepperNavigationTwo_titlePic"
+        android:layoutDirection="rtl"
+        android:visibility="gone"
+        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+        android:layout_marginBottom="@dimen/marginCenterStandard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+    <TextView
+        android:id="@+id/textView_fragmentStepperNavigationTwo_titleNotSelectPic"
+        android:text="@string/commentProductActivity_textView_titleNotSelectedPic"
+        android:gravity="center"
+        android:padding="@dimen/marginCenterStandard"
+        style="@style/text_red_x_large"
+        android:layout_margin="@dimen/marginForm"
+        android:background="@drawable/drawable_border_item_color_red"
+        android:layout_below="@+id/textView_fragmentStepperNavigationTwo_titlePic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardView_fragmentStepperNavigationTwo_btnSubmitComment"
+            android:layout_below="@+id/recyclerView_fragmentStepOneSubComment_listNegativeComment"
+            android:layout_marginVertical="@dimen/marginSurroundingStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:clickable="true"
+            android:foreground="?android:selectableItemBackground"
+            app:cardBackgroundColor="@color/lightBlue_500"
+            app:cardCornerRadius="5dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/textView_fragmentStepperNavigationTwo_titleBtnSubmitComment"
+                android:text="@string/commentProductActivity_textView_btnSubmitCommentWithoutPic"
+                android:layout_margin="@dimen/marginSurroundingStandard"
+                style="@style/text_white_large"
+                android:gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </androidx.cardview.widget.CardView>
+
+    </androidx.cardview.widget.CardView>
+
+
+
+
+
+
+    <include
+        android:id="@+id/layout_fragmentStepperNavigationTwoComment_checkNet"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentBottom="true"
+        layout="@layout/layout_loading_data"
+        android:layout_width="match_parent"
+        android:translationZ="2dp"
+        android:layout_height="match_parent" />
+
+</RelativeLayout>

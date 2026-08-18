@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/item_menuSortSearchProduct_itemZero"
+        android:title="@string/searchProductActivity_textView_titleSortDefault" />
+
+    <item android:id="@+id/item_menuSortSearchProduct_itemOne"
+        android:title="@string/searchProductActivity_textView_titleSortMostVisit" />
+
+    <item android:id="@+id/item_menuSortSearchProduct_itemTwo"
+        android:title="@string/searchProductActivity_textView_titleSortNewProduct" />
+
+    <item android:id="@+id/item_menuSortSearchProduct_itemThree"
+        android:title="@string/searchProductActivity_textView_titleSortMostBuy" />
+
+    <item android:id="@+id/item_menuSortSearchProduct_itemFour"
+        android:title="@string/searchProductActivity_textView_titleSortMinPrice" />
+
+    <item android:id="@+id/item_menuSortSearchProduct_itemFive"
+        android:title="@string/searchProductActivity_textView_titleSortMaxPrice" />
+
+</menu>

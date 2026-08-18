@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/marginCenterStandard"
+    android:layout_marginBottom="@dimen/marginCenterStandard"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <TextView
+        android:id="@+id/textView_recyclerViewListParamsComment_titleParamComment"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="@dimen/marginCenterStandard"
+        android:layout_marginRight="@dimen/marginSurroundingStandard"
+        style="@style/text_grey_large"
+        android:textStyle="bold"
+        tools:text="پارامتر"
+        android:padding="@dimen/marginCenterStandard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/textView_recyclerViewListParamsComment_valueParamComment"
+        android:layout_alignParentLeft="true"
+        android:layout_marginTop="@dimen/marginCenterStandard"
+        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+        style="@style/text_grey_large"
+        android:textStyle="bold"
+        tools:text="پارامتر"
+        android:padding="@dimen/marginCenterStandard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_below="@+id/textView_recyclerViewListParamsComment_valueParamComment"
+        android:layout_marginVertical="@dimen/marginCenterStandard"
+        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+        android:background="@color/grey_200"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_margin="0dp"
+            style="@style/line_separately"/>
+
+        <LinearLayout
+            android:layoutDirection="ltr"
+            android:weightSum="100"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <View
+                android:id="@+id/view_recyclerViewListParamsComment_progressParamComment"
+                android:layout_weight="10"
+                android:background="@color/red_400"
+                android:layout_width="0dp"
+                android:layout_height="5dp" />
+
+        </LinearLayout>
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_margin="0dp"
+            style="@style/line_separately"/>
+
+
+    </LinearLayout>
+
+
+
+</RelativeLayout>

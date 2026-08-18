@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/stepOneUserPaymentPanel"
+        android:title="@string/fragmentUserPaymentPanel_textView_titleTabOne" />
+
+    <item android:id="@+id/stepTwoUserPaymentPanel"
+        android:title="@string/fragmentUserPaymentPanel_textView_titleTabTwo" />
+
+    <item android:id="@+id/stepThreeUserPaymentPanel"
+        android:title="@string/fragmentUserPaymentPanel_textView_titleTabThree" />
+
+</menu>

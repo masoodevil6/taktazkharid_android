@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="@dimen/marginSurroundingStandard"
+    android:layout_gravity="right"
+    android:layoutDirection="rtl"
+    app:cardCornerRadius="5dp"
+    android:background="@color/grey_100"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imageView_recyclerViewGotoListComparisionProduct_imgProduct"
+            android:layout_width="150dp"
+            android:layout_height="150dp"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewGotoListComparisionProduct_titleProduct"
+            style="@style/text_grey_medium"
+            tools:text="asd ads asd as dasd as asd as dsa"
+            android:minLines="2"
+            android:maxLines="2"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewGotoListComparisionProduct_deleteProduct"
+            style="@style/text_white_large"
+            android:text="@string/searchProductActivity_textView_deleteFromComparisionProduct"
+            android:background="@color/red_400"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:gravity="center"
+            android:clickable="true"
+            android:foreground="?android:selectableItemBackground"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

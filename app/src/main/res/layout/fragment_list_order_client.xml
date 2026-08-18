@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/grey_200"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_fragmentListOrderClient_toolBar"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:background="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="?actionBarSize">
+
+                <ImageView
+                    android:id="@+id/imageView_fragmentListOrderClient_btnBack"
+                    android:layout_alignParentRight="true"
+                    android:layout_alignParentTop="true"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginRight="@dimen/marginSurroundingStandard"
+                    app:srcCompat="@drawable/icon_back_black"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    tools:ignore="VectorDrawableCompat" />
+
+                <TextView
+                    android:layout_toLeftOf="@+id/imageView_fragmentListOrderClient_btnBack"
+                    style="@style/text_grey_x_large"
+                    android:gravity="center_vertical|center_horizontal"
+                    android:text="@string/fragmentListOrderClient_textView_titleListOrderClients"
+                    android:padding="@dimen/marginCenterStandard"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+
+            </RelativeLayout>
+
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView_fragmentListOrderClient_btnTabSearchOrderClient"
+                    app:cardCornerRadius="@dimen/cardView_radiusLow"
+                    app:cardBackgroundColor="@color/white"
+                    android:layout_marginVertical="@dimen/marginCenterStandard"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <TextView
+                        android:id="@+id/textView_fragmentListOrderClient_titleTabSearchOrderClient"
+                        style="@style/text_grey_large"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="@string/fragmentListOrderClient_textView_titleTabSearchOrderClient"
+                        android:padding="@dimen/marginCenterStandard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView_fragmentListOrderClient_btnTabListOrderClient"
+                    app:cardCornerRadius="@dimen/cardView_radiusLow"
+                    app:cardBackgroundColor="@color/lightBlue_300"
+                    android:layout_marginVertical="@dimen/marginCenterStandard"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <TextView
+                        android:id="@+id/textView_fragmentListOrderClient_titleTabListOrderClient"
+                        style="@style/text_grey_large"
+                        android:textColor="@color/white"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="@string/fragmentListOrderClient_textView_titleTabListOrderClient"
+                        android:padding="@dimen/marginCenterStandard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+
+    <RelativeLayout
+        android:id="@+id/relativeLayout_fragmentListOrderClient_tabListOrderClient"
+        android:layout_below="@+id/cardView_fragmentListOrderClient_toolBar"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ScrollView
+            android:fillViewport="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentBottom="true"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:layout_marginTop="@dimen/marginSurroundingStandard"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    android:textStyle="bold"
+                    android:text="@string/fragmentListOrderClient_textView_titleListOrder"
+                    style="@style/text_grey_medium"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+                <RelativeLayout
+                    android:background="@color/white"
+                    android:layout_marginTop="@dimen/marginCenterStandard"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerView_fragmentListOrderClient_listOrderClient"
+                        android:visibility="gone"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentLeft="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:layoutDirection="rtl"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+
+                    <LinearLayout
+                        android:id="@+id/linearLayout_fragmentListOrderClient_notExistOrder"
+                        android:layout_centerVertical="true"
+                        android:layout_centerHorizontal="true"
+                        android:orientation="vertical"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="125dp"
+                            app:srcCompat="@drawable/icon_empty_basket_black"/>
+
+                        <TextView
+                            android:gravity="center"
+                            android:text="@string/fragmentListOrderClient_textView_titleNotExistOrder"
+                            style="@style/text_grey_x_large"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"/>
+
+                    </LinearLayout>
+
+                    <include
+                        android:id="@+id/layout_fragmentListOrderClient_checkNet"
+                        android:layout_alignParentRight="true"
+                        android:layout_alignParentLeft="true"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentBottom="true"
+                        layout="@layout/layout_loading_data"
+                        android:layout_width="match_parent"
+                        android:translationZ="2dp"
+                        android:layout_height="match_parent"/>
+
+                </RelativeLayout>
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </RelativeLayout>
+
+
+
+
+
+
+
+
+    <RelativeLayout
+        android:id="@+id/relativeLayout_fragmentListOrderClient_tabSearchOrderClient"
+        android:layout_below="@+id/cardView_fragmentListOrderClient_toolBar"
+        android:visibility="gone"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ScrollView
+            android:layout_alignParentTop="true"
+            android:layout_above="@+id/cardView_fragmentListOrderClient_formBtnSearchResOrder"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/textView_fragmentListOrderClient_descSearchOrder"
+                    android:layout_alignParentTop="true"
+                    android:layout_marginTop="@dimen/marginSurroundingStandard"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    android:textStyle="bold"
+                    android:text="@string/fragmentListOrderClient_textView_descSearchOrder"
+                    style="@style/text_grey_medium"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+                <LinearLayout
+                    android:paddingBottom="@dimen/marginCenterStandard"
+                    android:layout_marginTop="@dimen/marginCenterStandard"
+                    android:background="@color/white"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <TextView
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:text="@string/fragmentListOrderClient_textView_titleSearchOrder"
+                        style="@style/text_grey_medium"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <EditText
+                        android:id="@+id/editText_fragmentProfilePanelOneClient_valSearchResOrder"
+                        style="@style/editText_gray_large"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:gravity="left"
+                        android:paddingLeft="50dp"
+                        android:hint="@string/fragmentListOrderClient_textView_titleSearchOrder"
+                        tools:ignore="TextFields" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </ScrollView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardView_fragmentListOrderClient_formBtnSearchResOrder"
+            android:layout_alignParentBottom="true"
+            android:layout_width="match_parent"
+            android:layout_height="?android:actionBarSize">
+
+            <include
+                android:layout_margin="@dimen/marginSurroundingStandard"
+                android:id="@+id/layout_fragmentListOrderClient_btnSearchResOrder"
+                layout="@layout/layout_button_submit"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+        </androidx.cardview.widget.CardView>
+
+    </RelativeLayout>
+
+
+
+</RelativeLayout>

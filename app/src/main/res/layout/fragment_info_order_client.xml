@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/grey_200"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <androidx.cardview.widget.CardView
+        android:background="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="?actionBarSize">
+
+            <ImageView
+                android:id="@+id/imageView_fragmentInfoOrderClient_btnBack"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_back_black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                android:layout_toLeftOf="@+id/imageView_fragmentInfoOrderClient_btnBack"
+                style="@style/text_grey_x_large"
+                android:gravity="center_vertical|center_horizontal"
+                android:text="@string/fragmentInfoOrderClient_textView_titlePage"
+                android:padding="@dimen/marginCenterStandard"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+        </RelativeLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+
+
+
+
+    <androidx.core.widget.NestedScrollView
+        android:fillViewport="true"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+
+
+            <TextView
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                android:textStyle="bold"
+                android:text="@string/fragmentInfoOrderClient_textView_titleStatusOrder"
+                style="@style/text_grey_medium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <include
+                android:id="@+id/view_layoutStatusOrderClient_layoutStatusOrderClient"
+                layout="@layout/layout_status_order_client"/>
+
+
+
+
+
+
+
+
+
+            <LinearLayout
+                android:id="@+id/linearLayout_layoutStatusOrderClient_layoutSelectStatusOrderClient"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_marginTop="@dimen/marginSurroundingStandard"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    android:textStyle="bold"
+                    android:text="@string/fragmentInfoOrderClient_textView_titleSelectStateOrder"
+                    style="@style/text_grey_medium"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+                <include layout="@layout/layout_select_status_order_client"/>
+
+            </LinearLayout>
+
+
+
+
+
+
+
+
+
+
+
+            <TextView
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                android:textStyle="bold"
+                android:text="@string/fragmentInfoOrderClient_textView_titleAllBasketOrder"
+                style="@style/text_grey_medium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+
+            <FrameLayout
+                android:orientation="vertical"
+                android:layout_marginTop="@dimen/marginCenterStandard"
+                android:paddingBottom="@dimen/marginCenterStandard"
+                android:background="@color/white"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerView_layoutStatusOrderClient_listBasketOrder"
+                    android:layout_marginVertical="@dimen/marginMidCenterStandard"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+            </FrameLayout>
+
+
+
+
+
+
+
+
+
+
+
+            <TextView
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                android:textStyle="bold"
+                android:text="@string/fragmentInfoOrderClient_textView_titleInfoPaymentOrder"
+                style="@style/text_grey_medium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <include android:id="@+id/view_layoutStatusOrderClient_layoutInfoPaymentOrderClient"
+                layout="@layout/layout_info_payment_client"/>
+
+
+
+
+
+
+            <TextView
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                android:textStyle="bold"
+                android:text="@string/fragmentInfoOrderClient_textView_titleInfoTransactionOrder"
+                style="@style/text_grey_medium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <include android:id="@+id/view_layoutStatusOrderClient_layoutInfoTransactionOrderClient"
+                layout="@layout/layout_into_transaction_order"/>
+
+
+
+
+
+
+
+            <TextView
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                android:textStyle="bold"
+                android:text="@string/fragmentInfoOrderClient_textView_titleInfoPostOrder"
+                style="@style/text_grey_medium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <include android:id="@+id/view_layoutStatusOrderClient_layoutInfoPostOrderClient"
+                layout="@layout/layout_info_post_order"/>
+
+
+
+            <LinearLayout
+                android:id="@+id/linearLayout_layoutStatusOrderClient_layoutUserCommentOrderClient"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_marginTop="@dimen/marginSurroundingStandard"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    android:textStyle="bold"
+                    android:text="@string/fragmentInfoOrderClient_textView_titleInfoPostOrder"
+                    style="@style/text_grey_medium"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+                <include layout="@layout/layout_user_comment_order"/>
+
+            </LinearLayout>
+
+
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

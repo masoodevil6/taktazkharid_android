@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/relativeLayout_recyclerViewListValueFilter_itemValue"
+    android:layout_margin="@dimen/marginCenterStandard"
+    android:clickable="true"
+    android:foreground="?android:selectableItemBackground"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <CheckBox
+        android:id="@+id/checkBox_recyclerViewListValueFilter_checkBoxValue"
+        style="@style/Widget.AppCompat.CompoundButton.CheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentRight="true"
+        android:buttonTint="@color/lightBlue_700"
+        android:checked="false"
+        android:clickable="false"
+        android:layoutDirection="rtl"
+        android:layout_marginTop="-5dp"
+        android:layout_marginBottom="-5dp"
+        tools:text="برند" />
+
+    <View
+        android:id="@+id/view_recyclerViewListValueFilter_lineCheckBoxValue"
+        android:layout_below="@+id/checkBox_recyclerViewListValueFilter_checkBoxValue"
+        style="@style/line_shine_separately"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"/>
+
+</RelativeLayout>

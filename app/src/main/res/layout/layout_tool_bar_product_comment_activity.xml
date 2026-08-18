@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.Toolbar
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/toolBar_productCommentActivity"
+    app:layout_scrollFlags="enterAlways"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:orientation="vertical"
+        app:contentInsetLeft="0dp"
+        app:contentInsetStart="0dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layoutDirection="rtl"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize">
+
+            <ImageView
+                android:id="@+id/imageView_productCommentActivity_btnBack"
+                android:layout_gravity="center"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_back_black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                tools:ignore="VectorDrawableCompat" />
+
+
+            <TextView
+                style="@style/text_grey_x_large"
+                android:gravity="center"
+                android:text="@string/commentProductActivity_textView_TitleActivity"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+        </LinearLayout>
+
+
+        <com.aceinteract.android.stepper.StepperNavigationView
+            android:id="@+id/stepperNavigation_productCommentActivity_stepper"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:stepperItems="@menu/menu_steper_submit_comment"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:layout_marginBottom="@dimen/marginCenterStandard"
+            app:stepperTextSize="@dimen/textSizeMedium"
+            app:stepperWidgetColor="@color/lightBlue_800"
+            app:stepperType="tab_numbered" />
+
+    </LinearLayout>
+
+
+</androidx.appcompat.widget.Toolbar>

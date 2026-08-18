@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardView_recyclerViewSocial_itemSocial"
+    app:cardCornerRadius="5dp"
+    app:cardBackgroundColor="@color/white"
+    android:layout_marginRight="@dimen/marginSurroundingStandard"
+    android:layout_marginLeft="@dimen/marginSurroundingStandard"
+    android:layout_marginTop="@dimen/marginCenterStandard"
+    android:layout_marginBottom="@dimen/marginCenterStandard"
+    android:clickable="true"
+    android:foreground="?android:selectableItemBackground"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imageView_recyclerViewSocial_iconSocial"
+            android:layout_margin="@dimen/marginSurroundingStandard"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            app:srcCompat="@drawable/icon_social_black"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            tools:ignore="VectorDrawableCompat" />
+
+        <TextView
+            android:id="@+id/textView_recyclerViewSocial_titleSocial"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_toRightOf="@+id/imageView_recyclerViewSocial_iconSocial"
+            tools:text="telegram"
+            android:gravity="center"
+            android:layout_margin="@dimen/marginCenterStandard"
+            style="@style/text_white_large"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

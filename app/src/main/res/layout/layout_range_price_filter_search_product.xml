@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginBottom="@dimen/marginCenterStandard"
+    android:layout_marginTop="@dimen/marginSurroundingStandard"
+    android:layout_marginLeft="@dimen/marginSurroundingStandard"
+    android:layout_marginRight="@dimen/marginSurroundingStandard"
+    android:background="@color/grey_100"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_searchProductActivity_btnRangePriceFilter"
+        app:cardBackgroundColor="@color/grey_600"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_gravity="center"
+            android:textDirection="rtl"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                android:layout_marginTop="@dimen/marginMidCenterStandard"
+                android:layout_marginBottom="@dimen/marginMidCenterStandard"
+                android:layout_gravity="center"
+                android:text="@string/searchProductActivity_textView_titleRangePriceFilter"
+                style="@style/text_white_large"
+                android:gravity="center"
+                android:layout_weight="4"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <ImageView
+                android:id="@+id/imageView_searchProductActivity_iconRangePriceFilter"
+                android:layout_margin="@dimen/marginMidCenterStandard"
+                app:srcCompat="@drawable/icon_open_white"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                tools:ignore="VectorDrawableCompat" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <RelativeLayout
+        android:id="@+id/relativeLayout_searchProductActivity_layoutRangePrice"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/textView_searchProductActivity_deleteFilterRangePrice"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentLeft="true"
+            android:text="@string/searchProductActivity_textView_deleteAllFilterSelected"
+            style="@style/text_red_medium"
+            android:layout_margin="@dimen/marginCenterStandard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+
+        <com.google.android.material.slider.RangeSlider
+            android:id="@+id/rangeSlider_searchProductActivity_rangePrice"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentLeft="true"
+            android:layout_below="@+id/textView_searchProductActivity_deleteFilterRangePrice"
+            android:layout_margin="@dimen/marginSurroundingStandard"
+            android:layoutDirection="ltr"
+            android:valueFrom="10.0"
+            android:valueTo="30000.0"
+            android:stepSize="10.0"
+            app:values="@array/initialRangePriceSearchProduct"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_searchProductActivity_titleFromPrice"
+            android:layout_below="@+id/rangeSlider_searchProductActivity_rangePrice"
+            android:layout_alignParentRight="true"
+            style="@style/text_grey_medium"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginRight="@dimen/marginSurroundingStandard"
+            android:text="@string/searchProductActivity_textView_titleMinRangePriceFilter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_searchProductActivity_valueFromPrice"
+            android:layout_below="@+id/rangeSlider_searchProductActivity_rangePrice"
+            android:layout_toLeftOf="@+id/textView_searchProductActivity_titleFromPrice"
+            style="@style/text_blue_medium"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginRight="@dimen/marginSurroundingStandard"
+            android:layout_marginBottom="@dimen/marginSurroundingStandard"
+            tools:text="10.000.000 تومان"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+
+        <TextView
+            android:id="@+id/textView_searchProductActivity_titleToPrice"
+            android:layout_below="@+id/textView_searchProductActivity_titleFromPrice"
+            android:layout_alignParentRight="true"
+            style="@style/text_grey_medium"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginRight="@dimen/marginSurroundingStandard"
+            android:layout_marginBottom="@dimen/marginSurroundingStandard"
+            android:text="@string/searchProductActivity_textView_titleMaxRangePriceFilter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_searchProductActivity_valueToPrice"
+            android:layout_below="@+id/textView_searchProductActivity_titleFromPrice"
+            android:layout_toLeftOf="@+id/textView_searchProductActivity_titleFromPrice"
+            style="@style/text_blue_medium"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginRight="@dimen/marginSurroundingStandard"
+            android:layout_marginBottom="@dimen/marginSurroundingStandard"
+            tools:text="10.000.000 تومان"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <include
+            android:id="@+id/layout_searchProductActivity_btnSubmitRangePriceFilter"
+            android:layout_below="@+id/textView_searchProductActivity_valueToPrice"
+            layout="@layout/layout_button_submit"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginBottom="@dimen/marginSurroundingStandard"
+            android:layout_marginRight="@dimen/marginSurroundingStandard"
+            android:layout_marginLeft="@dimen/marginSurroundingStandard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+
+    </RelativeLayout>
+
+
+</LinearLayout>

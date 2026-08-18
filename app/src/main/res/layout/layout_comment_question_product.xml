@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginTop="@dimen/marginForm"
+    android:paddingBottom="@dimen/marginSurroundingStandard"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:layout_marginTop="@dimen/marginCenterStandard"
+        android:layout_marginRight="@dimen/marginSurroundingStandard"
+        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+        android:layout_marginBottom="@dimen/marginCenterStandard"
+        android:gravity="right"
+        android:text="@string/productActivity_textView_titleCommentUsers"
+        style="@style/text_grey_large"
+        android:textStyle="bold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView_productActivity_listShowComment"
+        android:layout_marginTop="@dimen/marginCenterStandard"
+        android:layout_marginRight="@dimen/marginSurroundingStandard"
+        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+        android:layout_marginBottom="@dimen/marginCenterStandard"
+        android:layoutDirection="rtl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_productActivity_showListComment"
+        android:layout_marginTop="@dimen/marginCenterStandard"
+        android:layout_marginRight="@dimen/marginSurroundingStandard"
+        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+        android:layout_marginBottom="@dimen/marginCenterStandard"
+        app:cardCornerRadius="10dp"
+        app:cardBackgroundColor="@color/grey_100"
+        android:clickable="true"
+        android:foreground="?android:selectableItemBackground"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_margin="@dimen/marginSurroundingStandard"
+            android:layoutDirection="ltr"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                app:srcCompat="@drawable/icon_arrow_left_black"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                android:text="@string/productActivity_textView_btnSubCommentUsers"
+                style="@style/text_grey_large"
+                android:gravity="center_vertical|center_horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="24dp"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_productActivity_showListQuestion"
+        android:layout_marginTop="@dimen/marginCenterStandard"
+        android:layout_marginRight="@dimen/marginSurroundingStandard"
+        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+        android:layout_marginBottom="@dimen/marginCenterStandard"
+        app:cardCornerRadius="10dp"
+        app:cardBackgroundColor="@color/grey_100"
+        android:clickable="true"
+        android:foreground="?android:selectableItemBackground"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_margin="@dimen/marginSurroundingStandard"
+            android:layoutDirection="ltr"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                app:srcCompat="@drawable/icon_arrow_left_black"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                android:text="@string/productActivity_textView_btnShowListQuestionUsers"
+                style="@style/text_grey_large"
+                android:gravity="center_vertical|center_horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="24dp"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_productActivity_showListSurvey"
+        android:layout_marginTop="@dimen/marginCenterStandard"
+        android:layout_marginRight="@dimen/marginSurroundingStandard"
+        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+        android:layout_marginBottom="@dimen/marginSurroundingStandard"
+        app:cardCornerRadius="10dp"
+        app:cardBackgroundColor="@color/grey_100"
+        android:clickable="true"
+        android:foreground="?android:selectableItemBackground"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_margin="@dimen/marginSurroundingStandard"
+            android:layoutDirection="ltr"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                app:srcCompat="@drawable/icon_arrow_left_black"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                android:text="@string/productActivity_textView_btnShowListSurvey"
+                style="@style/text_grey_large"
+                android:gravity="center_vertical|center_horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="24dp"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+</LinearLayout>

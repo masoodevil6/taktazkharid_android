@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize">
+
+        <LinearLayout
+            android:layoutDirection="rtl"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/imageView_dialogFragmentDescriptionProduct_btnExitFromDescription"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_back_black"
+                android:layout_gravity="center_vertical"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                android:text="@string/productActivity_textView_btnShowDescriptionProduct"
+                style="@style/text_grey_x_large"
+                android:gravity="center_vertical|center_horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <ScrollView
+        android:layout_marginRight="@dimen/marginDoubleSurroundingStandard"
+        android:layout_marginLeft="@dimen/marginDoubleSurroundingStandard"
+        android:layout_marginBottom="@dimen/marginSurroundingStandard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/textView_dialogFragmentDescriptionProduct_txtDescriptionProduct"
+            android:text="@string/productActivity_textView_btnShowDescriptionProduct"
+            style="@style/text_grey_large"
+            android:justificationMode="inter_word"
+            android:gravity="right"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+
+    </ScrollView>
+
+
+</LinearLayout>

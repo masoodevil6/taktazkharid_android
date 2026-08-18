@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layoutDirection="ltr"
+    android:layout_marginTop="@dimen/marginMidCenterStandard"
+    android:layout_marginBottom="@dimen/marginMidCenterStandard"
+    android:layout_marginRight="@dimen/marginCenterStandard"
+    android:layout_marginLeft="@dimen/marginCenterStandard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <View
+        android:id="@+id/imageView_recyclerViewListPropertiesComment_iconProperty"
+        android:layout_margin="@dimen/marginSurroundingStandard"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentRight="true"
+        android:background="@color/green_400"
+        android:layout_width="10dp"
+        android:layout_height="10dp"/>
+
+
+    <TextView
+        android:id="@+id/textView_recyclerViewListPropertiesComment_titleProperty"
+        android:layout_toLeftOf="@+id/imageView_recyclerViewListPropertiesComment_iconProperty"
+        style="@style/text_grey_medium"
+        android:layout_centerVertical="true"
+        tools:text="ویژگی"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</RelativeLayout>

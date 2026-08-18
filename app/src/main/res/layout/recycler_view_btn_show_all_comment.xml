@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardView_recyclerViewListShowFirstComment_itemAllComment"
+    android:layout_margin="@dimen/marginCenterStandard"
+    android:clickable="true"
+    android:foreground="?android:selectableItemBackground"
+    android:layout_gravity="right"
+    app:cardCornerRadius="10dp"
+    android:layout_width="150dp"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/imageView_recyclerViewListShowFirstComment_iconArrowSeeAllComment"
+            app:srcCompat="@drawable/icon_arrow_left_black"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true"
+            tools:ignore="VectorDrawableCompat" />
+
+        <TextView
+            android:gravity="center"
+            android:text="@string/productActivity_textView_titleSeeAllComment"
+            android:layout_below="@+id/imageView_recyclerViewListShowFirstComment_iconArrowSeeAllComment"
+            style="@style/text_blue_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/grey_200"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.cardview.widget.CardView
+        android:background="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="?actionBarSize">
+
+            <ImageView
+                android:id="@+id/imageView_fragmentCommentProductPanelFour_btnBack"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_back_black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                android:layout_toLeftOf="@+id/imageView_fragmentCommentProductPanelFour_btnBack"
+                style="@style/text_grey_x_large"
+                android:gravity="center_vertical|center_horizontal"
+                android:text="@string/fragmentCommentProductPanelFour_textView_titlePanelComment"
+                android:padding="@dimen/marginCenterStandard"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.core.widget.NestedScrollView
+            android:fillViewport="true"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_marginTop="@dimen/marginSurroundingStandard"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    android:textStyle="bold"
+                    android:text="@string/fragmentCommentProductPanelFour_textView_titleListComment"
+                    style="@style/text_grey_medium"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_marginTop="@dimen/marginCenterStandard"
+                    android:background="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerView_fragmentCommentProductPanelFour_listComment"
+                        android:visibility="gone"
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"/>
+
+
+                    <LinearLayout
+                        android:id="@+id/linearLayout_fragmentCommentProductPanelFour_layoutEmptyComment"
+                        android:orientation="vertical"
+                        android:layout_margin="@dimen/marginForm"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            app:srcCompat="@drawable/icon_error_red"
+                            android:layout_gravity="center"
+                            android:layout_width="match_parent"
+                            android:layout_height="60dp"
+                            tools:ignore="VectorDrawableCompat" />
+
+                        <TextView
+                            android:layout_marginTop="@dimen/marginSurroundingStandard"
+                            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                            android:gravity="center"
+                            android:text="@string/fragmentCommentProductPanelFour_textView_titleEmptyListComment"
+                            style="@style/text_grey_large"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"/>
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+
+        <include
+            android:id="@+id/layout_fragmentCommentProductPanelFour_checkNet"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentBottom="true"
+            layout="@layout/layout_loading_data"
+            android:layout_width="match_parent"
+            android:translationZ="2dp"
+            android:layout_height="match_parent"/>
+
+    </RelativeLayout>
+
+</LinearLayout>

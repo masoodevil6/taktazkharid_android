@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardView_recyclerViewListBasketInFirstPage_itemBasket"
+    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+    android:layout_marginVertical="@dimen/marginCenterStandard"
+    app:cardCornerRadius="@dimen/cardView_radiusMedium"
+    android:background="@color/white"
+    android:clickable="true"
+    android:foreground="?android:selectableItemBackground"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+
+    <RelativeLayout
+        android:layout_margin="@dimen/marginCenterStandard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imageView_recyclerViewListBasketInFirstPage_imageProduct"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginLeft="@dimen/marginSurroundingStandard"
+            android:layout_marginBottom="@dimen/marginCenterStandard"
+            android:layout_width="125dp"
+            android:layout_height="125dp"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInFirstPage_titleProduct"
+            android:layout_alignParentTop="true"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListBasketInFirstPage_imageProduct"
+            style="@style/text_grey_medium"
+            android:textStyle="bold"
+            tools:text="نام محصول"
+            android:minLines="2"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInFirstPage_titleColorSelected"
+            android:layout_below="@+id/textView_recyclerViewListBasketInFirstPage_titleProduct"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListBasketInFirstPage_imageProduct"
+            style="@style/text_blue_medium"
+            android:text="@string/recyclerViewListBasketInFirstPage_textView_titleColorSelected"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInFirstPage_valueColorSelected"
+            android:layout_below="@+id/textView_recyclerViewListBasketInFirstPage_titleProduct"
+            android:layout_toLeftOf="@+id/textView_recyclerViewListBasketInFirstPage_titleColorSelected"
+            android:layout_marginRight="@dimen/marginCenterStandard"
+            style="@style/text_blue_medium"
+            android:textStyle="bold"
+            tools:text="سفید"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInFirstPage_offPriceProduct"
+            android:layout_below="@+id/textView_recyclerViewListBasketInFirstPage_titleColorSelected"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListBasketInFirstPage_imageProduct"
+            style="@style/text_red_medium"
+            tools:text="2.500.000 تـومان تـخفیف"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInFirstPage_priceProduct"
+            android:layout_below="@+id/textView_recyclerViewListBasketInFirstPage_offPriceProduct"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListBasketInFirstPage_imageProduct"
+            style="@style/text_grey_medium"
+            tools:text="2.500.000 تـومان تـخفیف"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+
+        <ImageView
+            android:id="@+id/imageView_recyclerViewListBasketInFirstPage_btnDeleteFromBasket"
+            android:layout_below="@+id/imageView_recyclerViewListBasketInFirstPage_imageProduct"
+            android:layout_alignParentRight="true"
+            app:srcCompat="@drawable/icon_delete_red"
+            android:layout_margin="@dimen/marginCenterStandard"
+            android:layout_width="30dp"
+            android:layout_height="30dp"/>
+
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInFirstPage_titleNumBasket"
+            android:layout_below="@+id/imageView_recyclerViewListBasketInFirstPage_imageProduct"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListBasketInFirstPage_btnDeleteFromBasket"
+            android:layout_marginVertical="@dimen/marginSurroundingStandard"
+            android:layout_marginRight="@dimen/marginForm"
+            android:layout_marginLeft="@dimen/marginCenterStandard"
+            style="@style/text_grey_medium"
+            android:text="@string/recyclerViewListBasketInFirstPage_textView_titleNumSelected"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Spinner
+            android:id="@+id/spinner_recyclerViewListBasketInFirstPage_btnNumProductInBasket"
+            android:layout_below="@+id/imageView_recyclerViewListBasketInFirstPage_imageProduct"
+            android:layout_toLeftOf="@+id/textView_recyclerViewListBasketInFirstPage_titleNumBasket"
+            android:background="@drawable/drawable_border_item_color_selected"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:paddingHorizontal="@dimen/marginForm"
+            android:layout_marginLeft="@dimen/marginForm"
+            android:layout_marginRight="@dimen/marginSurroundingStandard"
+            android:paddingVertical="@dimen/marginCenterStandard"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+    </RelativeLayout>
+
+
+</androidx.cardview.widget.CardView>

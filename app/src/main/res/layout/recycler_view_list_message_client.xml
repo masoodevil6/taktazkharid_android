@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="@dimen/cardView_radiusMedium"
+    android:layout_marginVertical="@dimen/marginCenterStandard"
+    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:layout_margin="@dimen/marginCenterStandard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListMessageClient_titleMessage"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentRight="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/text_grey_medium"
+            tools:text="متن پیام"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListMessageClient_dateMessage"
+            android:layout_below="@+id/textView_recyclerViewListMessageClient_titleMessage"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:layout_marginRight="@dimen/marginSurroundingStandard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/text_red_medium"
+            tools:text="25 آذر 1401"/>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardView_recyclerViewListMessageClient_titleNewMessage"
+            android:layout_alignParentLeft="true"
+            android:layout_below="@+id/textView_recyclerViewListMessageClient_titleMessage"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginLeft="@dimen/marginSurroundingStandard"
+            app:cardBackgroundColor="@color/green_400"
+            app:cardCornerRadius="@dimen/cardView_radiusLow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_marginVertical="@dimen/marginCenterStandard"
+                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/text_white_medium"
+                android:textStyle="bold"
+                android:text="@string/recyclerViewListMessageClient_textView_titleNewMassage"/>
+
+        </androidx.cardview.widget.CardView>
+
+
+        <View
+            android:id="@+id/view_recyclerViewListMessageClient_lineUnderDate"
+            android:layout_below="@+id/textView_recyclerViewListMessageClient_dateMessage"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            style="@style/line_shine_separately"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListMessageClient_textMessage"
+            android:layout_below="@+id/view_recyclerViewListMessageClient_lineUnderDate"
+            android:layout_alignParentRight="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/text_grey_medium"
+            tools:text="متن پیام"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

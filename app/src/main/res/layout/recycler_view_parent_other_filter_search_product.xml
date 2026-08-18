@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginBottom="@dimen/marginCenterStandard"
+    android:layout_marginTop="@dimen/marginSurroundingStandard"
+    android:layout_marginLeft="@dimen/marginSurroundingStandard"
+    android:layout_marginRight="@dimen/marginSurroundingStandard"
+    android:background="@color/grey_100"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_searchProductActivity_btnOtherFilter"
+        app:cardBackgroundColor="@color/grey_600"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_gravity="center"
+            android:textDirection="rtl"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/textView_searchProductActivity_titleOtherFilter"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                android:layout_marginTop="@dimen/marginMidCenterStandard"
+                android:layout_marginBottom="@dimen/marginMidCenterStandard"
+                android:layout_gravity="center"
+                tools:text="فیلتر ها"
+                style="@style/text_white_large"
+                android:gravity="center"
+                android:layout_weight="4"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <ImageView
+                android:id="@+id/imageView_searchProductActivity_iconOtherFilter"
+                android:layout_margin="@dimen/marginMidCenterStandard"
+                app:srcCompat="@drawable/icon_open_white"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                tools:ignore="VectorDrawableCompat" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <LinearLayout
+        android:id="@+id/LinearLayout_searchProductActivity_layoutOtherBrand"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/textView_searchProductActivity_deleteOtherBrand"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentLeft="true"
+            android:text="@string/searchProductActivity_textView_deleteAllFilterSelected"
+            style="@style/text_red_large"
+            android:textDirection="ltr"
+            android:layout_gravity="left"
+            android:layout_margin="@dimen/marginCenterStandard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView_searchProductActivity_valueOtherFilter"
+            android:layout_gravity="right"
+            android:layoutDirection="rtl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+
+</LinearLayout>

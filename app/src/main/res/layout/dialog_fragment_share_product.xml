@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:text="@string/dialogFragmentShareProduct_textView_descriptionShare"
+        android:justificationMode="inter_word"
+        android:layout_marginTop="@dimen/marginSurroundingStandard"
+        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+        android:layout_marginRight="@dimen/marginSurroundingStandard"
+        android:layout_marginBottom="@dimen/marginCenterStandard"
+        style="@style/text_blue_medium"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <View
+        style="@style/line_shine_separately"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"/>
+
+    <LinearLayout
+        android:layout_marginTop="@dimen/marginSurroundingStandard"
+        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+        android:layout_marginRight="@dimen/marginSurroundingStandard"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardView_dialogFragmentShareProduct_copyLink"
+            app:cardCornerRadius="10dp"
+            app:cardBackgroundColor="@color/grey_200"
+            android:clickable="true"
+            android:foreground="?android:selectableItemBackground"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layoutDirection="rtl"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_marginBottom="@dimen/marginCenterStandard"
+                    android:layout_marginTop="@dimen/marginCenterStandard"
+                    android:layout_marginRight="@dimen/marginSurroundingStandard"
+                    app:srcCompat="@drawable/icon_copy_black"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:ignore="VectorDrawableCompat" />
+
+                <TextView
+                    android:text="@string/dialogFragmentShareProduct_textView_copyLink"
+                    style="@style/text_grey_medium"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+
+        <LinearLayout
+            android:layoutDirection="rtl"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView_dialogFragmentShareProduct_shareLinkWhatsUp"
+                app:cardCornerRadius="10dp"
+                app:cardBackgroundColor="@color/green_400"
+                android:clickable="true"
+                android:foreground="?android:selectableItemBackground"
+                android:layout_marginLeft="@dimen/marginCenterStandard"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layoutDirection="rtl"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:layout_marginBottom="@dimen/marginCenterStandard"
+                        android:layout_marginTop="@dimen/marginCenterStandard"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        app:srcCompat="@drawable/icon_whatup_white"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:ignore="VectorDrawableCompat" />
+
+                    <TextView
+                        android:text="@string/dialogFragmentShareProduct_textView_shareLinkWhatsUp"
+                        style="@style/text_white_medium"
+                        android:gravity="center"
+                        android:layout_gravity="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView_dialogFragmentShareProduct_shareLinkMessage"
+                app:cardCornerRadius="10dp"
+                app:cardBackgroundColor="@color/yellow_600"
+                android:clickable="true"
+                android:foreground="?android:selectableItemBackground"
+                android:layout_marginRight="@dimen/marginCenterStandard"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layoutDirection="rtl"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:layout_marginBottom="@dimen/marginCenterStandard"
+                        android:layout_marginTop="@dimen/marginCenterStandard"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        app:srcCompat="@drawable/icon_message_white"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:ignore="VectorDrawableCompat" />
+
+                    <TextView
+                        android:text="@string/dialogFragmentShareProduct_textView_shareLinkMessage"
+                        style="@style/text_white_medium"
+                        android:gravity="center"
+                        android:layout_gravity="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layoutDirection="rtl"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:layout_marginBottom="@dimen/marginSurroundingStandard"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView_dialogFragmentShareProduct_shareLinkFacebook"
+                app:cardCornerRadius="10dp"
+                app:cardBackgroundColor="@color/lightBlue_900"
+                android:clickable="true"
+                android:foreground="?android:selectableItemBackground"
+                android:layout_marginLeft="@dimen/marginCenterStandard"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layoutDirection="rtl"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:layout_marginBottom="@dimen/marginCenterStandard"
+                        android:layout_marginTop="@dimen/marginCenterStandard"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        app:srcCompat="@drawable/icon_facebook_white"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:ignore="VectorDrawableCompat" />
+
+                    <TextView
+                        android:text="@string/dialogFragmentShareProduct_textView_shareLinkFacebook"
+                        style="@style/text_white_medium"
+                        android:gravity="center"
+                        android:layout_gravity="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView_dialogFragmentShareProduct_shareLinkTwitter"
+                app:cardCornerRadius="10dp"
+                app:cardBackgroundColor="@color/lightBlue_200"
+                android:clickable="true"
+                android:foreground="?android:selectableItemBackground"
+                android:layout_marginRight="@dimen/marginCenterStandard"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layoutDirection="rtl"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:layout_marginBottom="@dimen/marginCenterStandard"
+                        android:layout_marginTop="@dimen/marginCenterStandard"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        app:srcCompat="@drawable/icon_twitter_white"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:ignore="VectorDrawableCompat" />
+
+                    <TextView
+                        android:text="@string/dialogFragmentShareProduct_textView_shareLinkTwitter"
+                        style="@style/text_white_medium"
+                        android:gravity="center"
+                        android:layout_gravity="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+</LinearLayout>

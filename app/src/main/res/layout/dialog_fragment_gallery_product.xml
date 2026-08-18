@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_fragmentDialogGallery_topTabs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:id="@+id/relativeLayout_fragmentDialogGallery_formTabs"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize">
+
+            <LinearLayout
+                android:layoutDirection="rtl"
+                android:layout_centerVertical="true"
+                android:layout_centerHorizontal="true"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="?attr/actionBarSize">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView_fragmentDialogGallery_tabMainGallery"
+                    android:layout_margin="@dimen/marginSurroundingStandard"
+                    app:cardBackgroundColor="@color/lightBlue_500"
+                    app:cardCornerRadius="10dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/textView_fragmentDialogGallery_txtMainGallery"
+                        style="@style/text_grey_x_large"
+                        android:textColor="@color/white"
+                        android:text="@string/productActivity_textView_tabMainGallery"
+                        android:padding="@dimen/marginCenterStandard"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                </androidx.cardview.widget.CardView>
+
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView_fragmentDialogGallery_tabCommentGallery"
+                    android:layout_margin="@dimen/marginSurroundingStandard"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="10dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/textView_fragmentDialogGallery_txtCommentGallery"
+                        style="@style/text_grey_x_large"
+                        android:text="@string/productActivity_textView_tabCommentGallery"
+                        android:padding="@dimen/marginCenterStandard"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+
+            <ImageView
+                android:id="@+id/imageView_fragmentDialogGallery_btnBack"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_back_black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                tools:ignore="VectorDrawableCompat" />
+
+        </RelativeLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+
+
+
+    <RelativeLayout
+        android:id="@+id/relativeLayout_fragmentDialogGallery_layoutMainGallery"
+        android:layout_below="@+id/cardView_fragmentDialogGallery_topTabs"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView_fragmentDialogGallery_listMainGallery"
+            android:layoutDirection="rtl"
+            android:layout_alignParentBottom="true"
+            android:background="@color/grey_300"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:layout_above="@+id/recyclerView_fragmentDialogGallery_listMainGallery"
+            style="@style/line_separately"
+            android:layout_margin="0dp"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+
+
+
+        <com.github.chrisbanes.photoview.PhotoView
+            android:id="@+id/photoView_fragmentDialogGallery_imgShowMainGallery"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:layout_centerVertical="true"
+            android:layout_centerHorizontal="true"
+            android:layout_above="@+id/recyclerView_fragmentDialogGallery_listMainGallery"
+            android:layout_width="wrap_content"
+            android:layout_height="250dp"/>
+
+
+
+        <RelativeLayout
+            android:id="@+id/relativeLayout_fragmentDialogGallery_layoutVideoMainGallery"
+            android:visibility="gone"
+            android:background="@color/black"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:layout_centerVertical="true"
+            android:layout_centerHorizontal="true"
+            android:layout_above="@+id/recyclerView_fragmentDialogGallery_listMainGallery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <VideoView
+                android:id="@+id/videoView_fragmentDialogGallery_videoMainGallery"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_centerHorizontal="true"/>
+
+            <ProgressBar
+                android:id="@+id/progressBar_fragmentDialogGallery_progressVideoMainGallery"
+                android:layout_centerVertical="true"
+                android:layout_centerHorizontal="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+
+
+
+
+    <RelativeLayout
+        android:id="@+id/relativeLayout_fragmentDialogGallery_layoutCommentGallery"
+        android:layout_below="@+id/cardView_fragmentDialogGallery_topTabs"
+        android:layout_alignParentBottom="true"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView_fragmentDialogGallery_listCommentGallery"
+            android:layoutDirection="rtl"
+            android:layout_alignParentBottom="true"
+            android:background="@color/grey_300"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:layout_above="@+id/recyclerView_fragmentDialogGallery_listCommentGallery"
+            style="@style/line_separately"
+            android:layout_margin="0dp"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+
+        <com.github.chrisbanes.photoview.PhotoView
+            android:id="@+id/photoView_fragmentDialogGallery_imgCommentMainGallery"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:layout_centerVertical="true"
+            android:layout_centerHorizontal="true"
+            android:layout_above="@+id/recyclerView_fragmentDialogGallery_listCommentGallery"
+            android:layout_width="wrap_content"
+            android:layout_height="250dp"/>
+
+
+
+
+
+
+        <RelativeLayout
+            android:id="@+id/relativeLayout_fragmentDialogGallery_layoutVideoCommentGallery"
+            android:visibility="gone"
+            android:background="@color/black"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:layout_centerVertical="true"
+            android:layout_centerHorizontal="true"
+            android:layout_above="@+id/recyclerView_fragmentDialogGallery_listCommentGallery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <VideoView
+                android:id="@+id/videoView_fragmentDialogGallery_videoCommentGallery"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_centerHorizontal="true"/>
+
+            <ProgressBar
+                android:id="@+id/progressBar_fragmentDialogGallery_progressVideoCommentGallery"
+                android:layout_centerVertical="true"
+                android:layout_centerHorizontal="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </RelativeLayout>
+
+
+    </RelativeLayout>
+
+
+
+
+</RelativeLayout>

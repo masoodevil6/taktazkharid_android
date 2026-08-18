@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/frameLayout_recyclerViewListColorProduct_parentColor"
+    android:layout_gravity="right"
+    android:layout_marginRight="@dimen/marginSurroundingStandard"
+    android:layout_marginLeft="@dimen/marginSurroundingStandard"
+    android:layout_marginTop="@dimen/marginCenterStandard"
+    android:layout_marginBottom="@dimen/marginCenterStandard"
+    app:cardBackgroundColor="@color/red_400"
+    app:cardCornerRadius="10dp"
+    android:layout_width="75dp"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <FrameLayout
+        android:id="@+id/frameLayout_recyclerViewListColorProduct_formColor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/frameLayout_recyclerViewListColorProduct_titleColor"
+            android:layout_marginRight="@dimen/marginSurroundingStandard"
+            android:layout_marginLeft="@dimen/marginSurroundingStandard"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginBottom="@dimen/marginCenterStandard"
+            android:gravity="center"
+            android:minLines="2"
+            android:maxLines="2"
+            tools:text="asd"
+            style="@style/text_grey_large"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </FrameLayout>
+
+
+</androidx.cardview.widget.CardView>

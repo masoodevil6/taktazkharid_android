@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardView_recyclerViewLastArticle_itemArticle"
+    android:layout_marginRight="@dimen/marginSurroundingStandard"
+    android:layout_marginLeft="@dimen/marginSurroundingStandard"
+    android:layout_marginTop="@dimen/marginCenterStandard"
+    android:layout_marginBottom="@dimen/marginCenterStandard"
+    android:clickable="true"
+    android:foreground="?android:selectableItemBackground"
+    app:cardCornerRadius="5dp"
+    app:cardBackgroundColor="@color/grey_200"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:layout_margin="@dimen/marginCenterStandard"
+        android:padding="@dimen/marginCenterStandard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imageView_recyclerViewLastArticle_imgArticle"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            app:srcCompat="@drawable/icon_social_black"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:ignore="VectorDrawableCompat" />
+
+        <TextView
+            android:id="@+id/textView_recyclerViewLastArticle_titleArticle"
+            android:layout_below="@+id/imageView_recyclerViewLastArticle_imgArticle"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            tools:text="عنوان مقاله"
+            style="@style/text_grey_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:id="@+id/view_recyclerViewLastArticle_line"
+            android:layout_below="@+id/textView_recyclerViewLastArticle_titleArticle"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            style="@style/line_separately"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+        <ImageView
+            android:id="@+id/imageView_recyclerViewLastArticle_iconTime"
+            android:layout_below="@+id/view_recyclerViewLastArticle_line"
+            android:layout_alignParentRight="true"
+            app:srcCompat="@drawable/icon_time_black"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:ignore="VectorDrawableCompat" />
+
+        <TextView
+            android:id="@+id/textView_recyclerViewLastArticle_timeReadingArticle"
+            android:layout_below="@+id/view_recyclerViewLastArticle_line"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewLastArticle_iconTime"
+            android:layout_marginRight="@dimen/marginCenterStandard"
+            tools:text="عنوان مقاله"
+            style="@style/text_grey_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewLastArticle_descriptionArticle"
+            android:layout_below="@+id/imageView_recyclerViewLastArticle_iconTime"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentLeft="true"
+            android:layout_margin="@dimen/marginCenterStandard"
+            android:ellipsize="end"
+            android:gravity="right"
+            tools:text="asd1 asd2 asd2 asd3"
+            style="@style/text_grey_medium"
+            android:maxLines="4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

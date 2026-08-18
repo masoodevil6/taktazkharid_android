@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_margin="@dimen/marginSurroundingStandard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <View
+        android:id="@+id/view_recyclerViewListParentProductComparision_borderTop"
+        android:background="@color/grey_700"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"/>
+
+    <TextView
+        android:id="@+id/textView_recyclerViewListParentProductComparision_titleParentAttr"
+        android:layout_below="@+id/view_recyclerViewListParentProductComparision_borderTop"
+        tools:text="مشخصه والد"
+        style="@style/text_blue_large"
+        android:background="@color/grey_50"
+        android:paddingHorizontal="@dimen/marginCenterStandard"
+        android:paddingVertical="@dimen/marginCenterStandard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <View
+        android:id="@+id/view_recyclerViewListParentProductComparision_lineUnderTitleParent"
+        android:layout_margin="0dp"
+        android:layout_below="@+id/textView_recyclerViewListParentProductComparision_titleParentAttr"
+        style="@style/line_shine_separately"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"/>
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView_recyclerViewListParentProductComparision_listTitleAttr"
+        android:layout_below="@+id/view_recyclerViewListParentProductComparision_lineUnderTitleParent"
+        android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+        android:layout_marginVertical="@dimen/marginCenterStandard"
+        android:layoutDirection="rtl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <View
+        android:id="@+id/view_recyclerViewListParentProductComparision_borderBottom"
+        android:layout_width="wrap_content"
+        android:layout_height="1dp"
+        android:layout_below="@+id/recyclerView_recyclerViewListParentProductComparision_listTitleAttr"
+        android:background="@color/grey_700" />
+
+    <View
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_above="@+id/view_recyclerViewListParentProductComparision_borderBottom"
+        android:layout_width="1dp"
+        android:layout_height="wrap_content"
+        android:background="@color/grey_700" />
+
+    <View
+        android:layout_alignParentRight="true"
+        android:layout_alignParentTop="true"
+        android:layout_above="@+id/view_recyclerViewListParentProductComparision_borderBottom"
+        android:layout_width="1dp"
+        android:layout_height="wrap_content"
+        android:background="@color/grey_700" />
+
+</RelativeLayout>

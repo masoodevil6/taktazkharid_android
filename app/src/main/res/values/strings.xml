@@ -1,0 +1,1325 @@
+<resources>
+    <string name="app_name">تک تاز خرید</string>
+    <string name="dismissToastMassage">باشه</string>
+    <string name="toastExitFromApp">برای خروج دوباره دکمه برگشت را بزنید</string>
+    <string name="leftEditTextSearch"> جستجو در </string>
+    <string name="rightEditTextSearch"> تــــک تــــاز خــــریـد </string>
+
+
+    <string name="emptyEmail">
+        لطفا ایمیل خود را وارد نمایید
+    </string>
+    <string name="errorFormatEmail">
+        فرمت ایمیل ارسال شده صحیح نمی باشد
+    </string>
+    <string name="errorEmailOrPassword">
+        ایمیل یا نام کاربری ارسال شده صحیح نمی باشد
+    </string>
+    <string name="errorPasswordCreated">
+        لطفا تمام قواعد ساخت رمز عبور را رعایت نمایید
+    </string>
+    <string name="errorEmptyRepeatPasswordCreated">
+        لطفا فیلد تکرار رمز عبور را وارد نمایید
+    </string>
+    <string name="errorRepeatPasswordCreated">
+        فیلد تکرار رمز عبور با فیلد رمز عبور انتخابی شما یکسان نمی باشد
+    </string>
+    <string name="succSendEmailNewClient">
+        ایمیلی شامل لینک تاییدیه، برای شما ارسال گشت. لطفا تایید نمایید.
+    </string>
+    <string name="errorLastSendEmailNewClient">
+        ایمیل تاییدیه قبلا برای شما ارسال گشته است
+    </string>
+    <string name="errorSendEmailNewClientExistLastClient">
+        کاربری با ایمیل فوق، قبلا ثبت نام کرده است
+    </string>
+    <string name="errorServerSendEmailNewClientExist">
+        مشکلی در سیستم به وجود آمده است، لطفا بعدا تلاش نمایید
+    </string>
+    <string name="errorMaxComparisionListProduct">
+        نمی توان بیش از 4 محصول برای لیست مقایسه انتخاب نمود
+    </string>
+    <string name="errorMinComparisionListProduct">
+        برای مقایسه محصولات حداقل باید 2 محصول انتخاب شود.
+    </string>
+    <string name="errorGetMoreDataProductFromServer">
+        مشکلی در دریافت اطلاعات رخ داده است، لطفا بعدا تلاش نمایید.
+    </string>
+    <string name="errorMaxAddToBasketPorduct">
+        بیش از ظرفیت مجاز انتخاب نموده اید
+    </string>
+    <string name="errorMinAddToBasketPorduct">
+        محصول کاملا از سبد خرید شما حذف شده است
+    </string>
+    <string name="errorAddToBasketPorduct">
+        مشکلی در سرور برای افزودن محصول مورد نظر در سبد خرید رخ داده است، لطفا بعدا تلاش نمایید.
+    </string>
+    <string name="succAddToBasketProduct">
+        محصول با موفقیت در سبد خرید اضافه گشت.
+    </string>
+    <string name="succNegativeToBasketProduct">
+        محصول با موفقیت از سبد خرید کم/حذف گشت.
+    </string>
+    <string name="errAddFavoriteProductUser">
+        برای اضافه کردن محصول به لیست علاقه مندی ها، ابتدا باید وارد حساب کاربری خود شوید.
+    </string>
+    <string name="errGetListChartPrice">
+        خطایی در هنگام دریافت لیست تغییرات قیمت محصول رخ داده است، لطفا بعدا تلاش نمایید.
+    </string>
+    <string name="errExistProductForGetListChartPrice">
+        داده ای در طول این 30 روز برای نمایش یافت نشد.
+    </string>
+    <string name="succLinkCopyInClipBoard">
+        لیک کپی شد
+    </string>
+    <string name="errorSendLickOrDisLickCommentProduct">
+        متسفانه مشکلی از سمت سرور رخ داده است، لطفا بعدا تلاش نمایید
+    </string>
+    <string name="errorNotLoginForSendLickOrDisLickCommentProduct">
+        کاربر گرامی، برای این کار لطفا وارد حساب کاربری خود شوید
+    </string>
+    <string name="errorNotLoginForGoToSubmitNewCommentProduct">
+        کاربر گرامی، برای ثبت نظر خود، ابتدا وارد حساب کاربری شوید
+    </string>
+
+    <string name="errorSubmitAnswerOrQuestionProduct">
+        لطفا فیلد مربوطه را پر نمایید و سپس اقدام به ارسال کنید.
+    </string>
+
+    <string name="errorSubmitQuestionProduct">
+        مشکلی در ارسال سوال شما رخ داده است، لطفا بعدا تلاش نمایید
+    </string>
+    <string name="succSubmitQuestionProduct">
+        پرسش شما با موفقیت ارسال گشت، بعد از تایید در لیست پرسش ها قرار می گیرد
+    </string>
+
+    <string name="errorSubmitAnswerQuestionProduct">
+        مشکلی در ارسال پاسخ شما رخ داده است، لطفا بعدا تلاش نمایید
+    </string>
+    <string name="succSubmitAnswerQuestionProduct">
+        پاسخ شما با موفقیت ارسال گشت، بعد از تایید در لیست پرسش و پاسخ ها قرار می گیرد
+    </string>
+
+    <string name="errorSubmitSurveyProduct">
+        مشکلی در ارسال نظر سنجی شما رخ داده است، لطفا بعدا تلاش نمایید
+    </string>
+    <string name="succSubmitSurveyProduct">
+        نظر سنتجی شما با موفقیت ارسال گشت، با تشکر از همکاری شما
+    </string>
+
+    <string name="errGetListProductForComparision">
+        مشکلی در دریافت لیست محصولات برای مقایسه رخ داد، لطفا دوباره تلاش نمایید.
+    </string>
+
+    <string name="errEmptySubmitTitleComment">
+        برای ارسال نظر خو، بخش "عنوان نظر" را باید پر نمایید.
+    </string>
+    <string name="errEmptySubmitTextComment">
+        برای ارسال نظر خو، بخش "متن نظر" را باید پر نمایید.
+    </string>
+    <string name="errSubmitTextComment">
+       مشکلی در ارسال نظر شما رخ داده است، لطفا دوباره تلاش نمایید.
+    </string>
+    <string name="succSubmitTextComment">
+        نظر شما با موفقیت ارسال گشت، با تشکر از وقتی که گذاشتید
+    </string>
+
+    <string name="errorCantUploadPicMoreFiveForComment">
+        کاربر گرامی، مجاز به انتخاب بیش از 5 تصویر نمی باشد
+    </string>
+    <string name="errorLastSelectUploadPicForComment">
+        کاربر گرامی، شما قبلا این تصویر را انتخاب کرده اید
+    </string>
+    <string name="errDeleteFromBasket">
+        مشکلی در فرایند حذف کالا از سبد خرید شما رخ داده است، لطفا بعدا تلاش نمایید.
+    </string>
+    <string name="errUpdateNumBasket">
+        مشکلی در فرایند افزودن کالا به سبد خرید شما رخ داده است، لطفا بعدا تلاش نمایید.
+    </string>
+    <string name="errorChooseAvatarClient">
+        مشکلی در ارسال اطلاعات رخ داد، لطفا دوباره تلاش نمایید.
+    </string>
+
+    <string name="errorSubNewPasswordClient">
+        مشکلی در ارسال اطلاعات رخ داد، لطفا دوباره تلاش نمایید.
+    </string>
+    <string name="errorInvalidDataSubNewPasswordClient">
+        اطلاعات ارسال شده صحیح نمی باشد
+    </string>
+    <string name="succSubNewPasswordClient">
+        درخواست شما با موفقیت انجام گشت
+    </string>
+    <string name="errorExistEmailSubNewPasswordClient">
+        ایمیل مربوطه قبلا برای شما ارسال شده است
+    </string>
+    <string name="succEmailSubNewPasswordClient">
+        ایمیل مربوطه برای شما ارسال گشت
+    </string>
+
+    <string name="errorCancelStatusOrderClient">
+        مشکلی در ارسال اطلاعات رخ داد، لطفا دوباره تلاش نمایید.
+    </string>
+    <string name="succCancelStatusOrderClient">
+        درخواست شما برای لغو کردن سفارش خود، با موفقیت انجام گشت
+    </string>
+
+    <string name="errorSubmitUserCommentOrder">
+        مشکلی در ارسال اطلاعات رخ داد، لطفا دوباره تلاش نمایید.
+    </string>
+    <string name="succSubmitUserCommentOrder">
+         با تشکر از وقتی که گذاشتین، نظر شمار با موفقیت ثبت شد.
+    </string>
+
+
+    <string name="errSubInfoClient">
+        مشکلی در ارسال اطلاعات رخ داد، لطفا دوباره تلاش نمایید.
+    </string>
+    <string name="errSubInfoClientIsEmpty">
+        اطلاعات فیلد های مربوطه را پر نمایید.
+    </string>
+    <string name="errSubInfoClientIsNotFa">
+        نام و نام خانوادگی را باید فارسی وارد نمایید.
+    </string>
+    <string name="succSubInfoClient">
+        درخواست شما با موفقیت انجام گشت
+    </string>
+
+
+    <string name="errSibChangeEmailInvalidLogin">
+        اتصال شما منسوخ شده است
+    </string>
+    <string name="errSibChangeEmailSameLastAndNewEmail">
+        ایمیل وارد شده با ایمیل سابق شما برابر است
+    </string>
+    <string name="errSibChangeEmailExistOtherClient">
+        ایمیل وارد شده با ایمیل کاربر دیگری برابر است
+    </string>
+    <string name="errSibChangeEmailExistRequest">
+        درخواستی از قبل برای شما ارسال شده است
+    </string>
+    <string name="succSibChangeEmail">
+        پیامی برای ایمیل جدید شما ارسال گشت
+    </string>
+    <string name="errSibChangeEmailOtherError">
+        مشکلی در ارسال اطلاعات رخ داد، لطفا دوباره تلاش نمایید.
+    </string>
+    <string name="errSibChangeEmailErrorFormatEmail">
+        فرمت ایمیل ارسال شده صحیح نمی باشد
+    </string>
+
+    <string name="errNotExistResOrderClient">
+        سفارشی با شماره رژرو فوق یافت نشد
+    </string>
+
+    <string name="errorOnDeleteProductFromListFavorites">
+        مشکلی در هنگام انجام درخواست رخ داده است، لطفا دوباره تلاش نمایید.
+    </string>
+
+    <string name="succSearchCodeOffPanel">
+        کد تخفیف با موفقیت به لیست شما اضافه و ثبت شد
+    </string>
+    <string name="searchNotExistCodeOffPanel">
+        کد تخفیف وارد شده صحیح نمی باشد.
+    </string>
+    <string name="errorSearchCodeOffPanel">
+        مشکلی در ارسال اطلاعات رخ داد، لطفا دوباره تلاش نمایید.
+    </string>
+
+
+    <string name="errorEmptyServerDataAddressClient">
+        اطلاعات وارد شده صحیح نمی باشد.
+    </string>
+    <string name="errorGetListCityPart">
+        مشکلی در ارسال اطلاعات رخ داد، لطفا دوباره تلاش نمایید.
+    </string>
+    <string name="errorEmptyInputDataFormAddressClient">
+        لطفا تمامی فیلد های آدرس را پر نمایید
+    </string>
+    <string name="errorSendDataFormAddressClient">
+        مشکلی در ارسال اطلاعات رخ داد، لطفا دوباره تلاش نمایید.
+    </string>
+    <string name="succSendDataFormAddressClient">
+        اطلاعات آدرس با موفقیت ثبت شد
+    </string>
+
+
+
+
+
+    <string name="IntroActivity_errorConnectInternet"> خطا در اتصال به سرور … </string>
+    <string name="IntroActivity_tryCheckInternet"> تلاش دوباره </string>
+
+    <string name="errorConnect_layoutLoadingData_title"> خطا در برقراری ارتباط  </string>
+    <string name="errorConnect_layoutLoadingData_btn"> تلاش دوباره </string>
+
+
+    <string name="homeActivity_itemOne_tabHome"> خانه </string>
+    <string name="homeActivity_itemOne_tabCategory"> دسته بندی ها </string>
+    <string name="homeActivity_itemOne_tabBasket"> سبد خرید </string>
+    <string name="homeActivity_itemOne_tabProfile"> پروفایل </string>
+
+
+    <string name="fragmentProfile_titleText_insertEmail">
+        برای ورود و ثبت نام در فروشگاه تک تاز خرید، پست الکترونیک خود را وارد نمایید
+    </string>
+    <string name="fragmentProfile_editText_hintInsertEmail">
+        پست الکترونیک
+    </string>
+    <string name="fragmentProfile_button_titleSubmitEmail">
+        ورود یا ثبت نام
+    </string>
+    <string name="fragmentProfile_textView_stateLogin">
+        <span>با ورود یا ثبت نام در فروشگاه تک تاز خرید تمامی </span>
+        <a href="https://taktazkharid.com/about-us"> شرایط و قوانین </a>
+        <span> را می پذیرید. </span>
+   </string>
+
+
+    <string name="fragmentProfile_textView_gotoAccount">
+        ورود به:
+    </string>
+    <string name="fragmentProfile_textView_insertPassword">
+        لطفا رمز عبور خود را وارد نمایید
+    </string>
+    <string name="fragmentProfile_textView_hintPassword">
+        رمز عبور
+    </string>
+    <string name="fragmentProfile_button_titleSubmitPassword">
+        ورود
+    </string>
+
+
+    <string name="fragmentRegister_textView_createAccount">
+        ساخت اکانت برای:
+    </string>
+
+    <string name="layoutCheckPassword_editText_hintPassword">
+         رمز عبور
+    </string>
+
+    <string name="layoutCheckPassword_editText_hintRepeatPassword">
+         تکرار رمز عبور
+    </string>
+
+    <string name="layoutCheckPassword_textView_paramOne">
+        وجود حداقل یک حرف انگلیسی
+    </string>
+    <string name="layoutCheckPassword_textView_paramTwo">
+        وجود حداقل یک رقم عدد
+    </string>
+    <string name="layoutCheckPassword_textView_paramThree">
+        وجود حداقل یک @
+    </string>
+    <string name="layoutCheckPassword_textView_paramFour">
+        وجود حداقل 8 کاراکتر
+    </string>
+    <string name="layoutCheckPassword_textView_paramFive">
+        عدم وجود کاراکترهای ( \ , / , ? , . ,...) , space
+    </string>
+    <string name="layoutCheckPassword_textView_paramSix">
+        ورودی انگلیسی
+    </string>
+
+
+    <string name="fragmentRegister_button_titleSubmitData">
+        ساخت حساب
+    </string>
+
+
+    <string name="fragmentSearch_editText_searcher">
+        جستجوی محصول، دسته یا برند و ...
+    </string>
+    <string name="fragmentSearch_textView_titleSearchProduct">
+        جستجو در محصولات
+    </string>
+    <string name="fragmentSearch_textView_titleSearchCategory">
+        جستجو در دسته بندی ها
+    </string>
+    <string name="fragmentSearch_textView_titleSearchBrand">
+        جستجو در برندها
+    </string>
+    <string name="fragmentSearch_textView_notExistResult">
+        نتیجه ای یافت نشد
+    </string>
+    <string name="fragmentSearch_textView_brandFromCategory">
+        در دسته بندی
+    </string>
+
+
+    <string name="fragmentHome_textView_brandSelection">
+        برند های منتخب
+    </string>
+
+    <string name="fragmentHome_textView_categorySelection">
+        دسته بند های منتخب
+    </string>
+
+    <string name="fragmentHome_textView_productMostVisit">
+        بیشترین دیده شده ها
+    </string>
+
+    <string name="fragmentHome_textView_lastArticle">
+        آخزین مقالات
+    </string>
+
+    <string name="fragmentHome_textView_social">
+        شبکه های اجتمایی ما
+    </string>
+
+
+    <string name="searchProductActivity_editText_hintSearch">
+        جستجو محصول
+    </string>
+
+    <string name="searchProductActivity_textView_titleFilter">
+        فیلترها
+    </string>
+    <string name="searchProductActivity_textView_closeLayoutFilter">
+        مشاهده کالاها
+    </string>
+    <string name="searchProductActivity_textView_deleteAllFilterSelected">
+        حذف تمامی فیلترها
+    </string>
+    <string name="searchProductActivity_textView_titleBrandFilter">
+        برندها
+    </string>
+    <string name="searchProductActivity_textView_titleColorFilter">
+        رنگ ها
+    </string>
+    <string name="searchProductActivity_textView_titleRangePriceFilter">
+        محدوده قیمت
+    </string>
+    <string name="searchProductActivity_textView_titleMinRangePriceFilter">
+        فیلتر شروع قیمت:
+    </string>
+    <string name="searchProductActivity_textView_titleMaxRangePriceFilter">
+        فیلتر پایان قیمت:
+    </string>
+    <string name="searchProductActivity_textView_btnSubmitRangePriceFilter">
+        اعمال فیلتر
+    </string>
+    <string name="searchProductActivity_textView_titleExistFilter">
+        فقط موجودها
+    </string>
+    <string name="searchProductActivity_textView_passPriceProduct">
+        تـومـان
+    </string>
+    <string name="searchProductActivity_textView_addToComparisionProduct">
+        افـزودن بـه لـیست مـقایسه
+    </string>
+    <string name="searchProductActivity_textView_removeFromComparisionProduct">
+        حذف از لـیست مـقایسه
+    </string>
+    <string name="searchProductActivity_textView_notExistProduct">
+        نـا مـوجـود
+    </string>
+    <string name="searchProductActivity_textView_notExistListComparisionProduct">
+        هنوز محصولی را برای مقایسه انتخاب نکرده اید
+    </string>
+    <string name="searchProductActivity_textView_gotoComparisionProduct">
+        مقایسه محصولات
+    </string>
+    <string name="searchProductActivity_textView_deleteFromComparisionProduct">
+        حذف
+    </string>
+    <string name="searchProductActivity_textView_openListComparisionProduct">
+        لیست محصولات برای مقایسه
+    </string>
+
+
+    <string name="searchProductActivity_textView_titleSortDefault">
+        مرتب سازی
+    </string>
+    <string name="searchProductActivity_textView_titleSortMostVisit">
+        پربازدید ترین
+    </string>
+    <string name="searchProductActivity_textView_titleSortNewProduct">
+        جدیدترین
+    </string>
+    <string name="searchProductActivity_textView_titleSortMostBuy">
+        پر فروش ترین
+    </string>
+    <string name="searchProductActivity_textView_titleSortMinPrice">
+        ارزانترین
+    </string>
+    <string name="searchProductActivity_textView_titleSortMaxPrice">
+        گرانترین
+    </string>
+
+
+    <string name="productActivity_textView_tabMainGallery">
+        تصاویر محصول
+    </string>
+    <string name="productActivity_textView_tabCommentGallery">
+        تصاویر ارسالی
+    </string>
+    <string name="productActivity_textView_خffTimerDown">
+        تومان تخفیف
+    </string>
+    <string name="productActivity_textView_untilOffTimerDown">
+        تا
+    </string>
+    <string name="productActivity_textView_fromNumberComment">
+        از
+    </string>
+    <string name="productActivity_textView_InNumberComment">
+        رأی
+    </string>
+    <string name="productActivity_textView_titleListColor">
+        رنگ بندی ها
+    </string>
+    <string name="productActivity_textView_passPriceProduct">
+        تومان
+    </string>
+    <string name="productActivity_textView_passOffPriceProduct">
+        درصد
+    </string>
+    <string name="productActivity_textView_addToBasket">
+        افـزودن بـه سـبد خـرید
+    </string>
+    <string name="productActivity_textView_titleNotExistProduct">
+        نـامـوجـود
+    </string>
+    <string name="productActivity_textView_titleListLikerProduct">
+        محصولات مشابه
+    </string>
+    <string name="productActivity_textView_titleListAttrProduct">
+        ویژگی های محصول
+    </string>
+    <string name="productActivity_textView_btnShowFormAttr">
+        مشخصات فنی
+    </string>
+    <string name="productActivity_textView_btnShowDescriptionProduct">
+        معرفی اجمالی محصول
+    </string>
+
+    <string name="productActivity_textView_titleStatePostExpress">
+        امکان تحویل اکسپرس
+    </string>
+    <string name="productActivity_textView_titleStatePayLocation">
+        امکان پرداخت در محل
+    </string>
+    <string name="productActivity_textView_titleStateOrginal">
+        ضمانت اصل بودن کالا
+    </string>
+    <string name="productActivity_textView_titleStateBestPrice">
+        تضمین بهترین قیمت
+    </string>
+
+
+    <string name="productActivity_textView_btnShowChartPriceProduct">
+        نمودار تغییر قیمت
+    </string>
+    <string name="productActivity_textView_btnShowComparisionProducts">
+        مقایسه محصولات
+    </string>
+    <string name="productActivity_textView_btnShareThisProduct">
+        اشتراک گذاری
+    </string>
+
+
+    <string name="productActivity_textView_chartTitlePrice">
+        قیمت
+    </string>
+    <string name="productActivity_textView_chartTitleDate">
+        تاریخ
+    </string>
+
+    <string name="dialogFragmentShareProduct_textView_descriptionShare">
+        برای معرفی و اشتراک گذاری محصول به دوستان خود، یکی از روش های زیر را انخاب نمایید:
+    </string>
+    <string name="dialogFragmentShareProduct_textView_copyLink">
+        کپی لینک
+    </string>
+    <string name="dialogFragmentShareProduct_textView_shareLinkWhatsUp">
+        واتـس آپ
+    </string>
+    <string name="dialogFragmentShareProduct_textView_shareLinkMessage">
+        پیـامـک
+    </string>
+    <string name="dialogFragmentShareProduct_textView_shareLinkFacebook">
+        فیـس بـوک
+    </string>
+    <string name="dialogFragmentShareProduct_textView_shareLinkTwitter">
+        تـویـیتر
+    </string>
+    <string name="dialogFragmentShareProduct_textView_shareLinkTelegram">
+        تـلگرام
+    </string>
+
+    <string name="productActivity_textView_titleCommentUsers">
+        دیـدگاه کـاربران
+    </string>
+    <string name="productActivity_textView_titleSeeAllComment">
+        مشاهده تمام نظرات
+    </string>
+    <string name="productActivity_textView_listComment_sortOne">
+        نظرات کاربران
+    </string>
+    <string name="productActivity_textView_listComment_sortTwo">
+        مفید ترین نظرات
+    </string>
+    <string name="productActivity_textView_listComment_sortThree">
+        جدیدترین نظرات
+    </string>
+    <string name="productActivity_textView_listComment_titleParams">
+        امتیاز های داده شده
+    </string>
+    <string name="productActivity_textView_listComment_titleUserBuyProduct">
+        کاربر خریدار
+    </string>
+    <string name="productActivity_textView_listComment_titleLikeCommentProduct">
+        آیا نظر را پسندیدید؟
+    </string>
+
+    <string name="productActivity_textView_btnSubCommentUsers">
+        دیدگاه خود را درباه کالا بنویسید
+    </string>
+
+    <string name="productActivity_textView_titleQuestionUsers">
+        پـرسش و پـاسخ ها
+    </string>
+    <string name="productActivity_floatActionButton_titleSubmitQuestion">
+        پـرسش
+    </string>
+    <string name="productActivity_textView_listQuestion_sortOne">
+        جدیدترین پرسش ها
+    </string>
+    <string name="productActivity_textView_listQuestion_sortTwo">
+        بیشترین پاسخ به پرسش
+    </string>
+    <string name="productActivity_textView_listQuestion_sortThree">
+        پرسش های شما
+    </string>
+    <string name="productActivity_textView_gatQuestion">
+        سـوال
+    </string>
+    <string name="productActivity_textView_tagAnswerQuestion">
+        پـاسخ
+    </string>
+    <string name="productActivity_textView_btnAnswerQuestion">
+        پـاسخ به این پـرسش ...
+    </string>
+
+    <string name="productActivity_textView_titleSubmitQuestionProduct">
+        سوال درباره محصول
+    </string>
+    <string name="productActivity_textView_DescriptionLastForSubmitQuestion">
+        پـرسش خود را درباره کالای
+    </string>
+    <string name="productActivity_textView_DescriptionPassForSubmitQuestion">
+        مطرح نمایید.
+    </string>
+    <string name="productActivity_textView_btnSubmitQuestionProduct">
+        ارسـال پـرسش
+    </string>
+
+    <string name="productActivity_textView_titleSubmitAnswerQuestionProduct">
+        پاسخ به پرسش
+    </string>
+    <string name="productActivity_textView_btnSubmitAnswerQuestionProduct">
+        ارسـال پاسخ
+    </string>
+
+    <string name="productActivity_textView_btnShowListQuestionUsers">
+        پـرسش و پـاسخ
+    </string>
+
+    <string name="productActivity_textView_titleDialogSurveyProduct">
+        نـظر سـنجی
+    </string>
+    <string name="productActivity_textView_btnSubmitSurveyProduct">
+        ارسـال نـظر سـنجی
+    </string>
+    <string name="productActivity_textView_titleQuestionSurveyProduct">
+        سـوال
+    </string>
+    <string name="productActivity_textView_titleAnswerQuestionSurveyProduct">
+        گزینه
+    </string>
+    <string name="productActivity_textView_lastTextNumAnswerQuestionSurveyProduct">
+        [ تعداد شرکت کننده ها:
+    </string>
+    <string name="productActivity_textView_passTextNumAnswerQuestionSurveyProduct">
+         نفر ]
+    </string>
+    <string name="productActivity_textView_lastTextNumPercentSurveyProduct">
+        [
+    </string>
+    <string name="productActivity_textView_passTextNumPercentSurveyProduct">
+         درصد ]
+    </string>
+
+    <string name="productActivity_textView_btnShowListSurvey">
+        لـیست نـظرسنجی
+    </string>
+
+    <string name="fragmentAddComparisionProduct_textView_allBrand">
+        همه دسته بندی ها
+    </string>
+
+
+    <string name="comparisionProductActivity_textView_TitleActivity">
+        مقایسه محصولات
+    </string>
+    <string name="comparisionProductActivity_textView_TitleListProdcut">
+        محصولات انتخاب شده
+    </string>
+
+
+    <string name="commentProductActivity_textView_TitleActivity">
+        نـظر دهی دربـاره کالا
+    </string>
+    <string name="commentProductActivity_textView_stepOneSubComment">
+        ثـبـت نـظر
+    </string>
+    <string name="commentProductActivity_textView_stepTwoSubComment">
+        ارسـال تصویر
+    </string>
+    <string name="commentProductActivity_textView_stepThreeSubComment">
+        نـتیجه ارسال
+    </string>
+
+    <string name="commentProductActivity_textView_stepOne_titleComment">
+        عنوان نـظر
+    </string>
+    <string name="commentProductActivity_textView_stepOne_textComment">
+        متن نـظر
+    </string>
+    <string name="commentProductActivity_textView_stepOne_offerComment">
+        پیشنهاد شما
+    </string>
+    <string name="commentProductActivity_textView_stepOne_titlePostiveComment">
+        نقاط قوت محصول
+    </string>
+    <string name="commentProductActivity_textView_stepOne_titleNegativeComment">
+        نقاط ضعف محصول
+    </string>
+    <string name="commentProductActivity_textView_stepOne_btnSubmitComment">
+        ثـبت نـظر
+    </string>
+    <string name="commentProductActivity_itemSpinner_itemDefault_offerComment">
+        پیشنهادی ندارم
+    </string>
+    <string name="commentProductActivity_editText_postiveComment">
+        نقطه قوت محصول
+    </string>
+    <string name="commentProductActivity_editText_negativeComment">
+        نقطه ضعف محصول
+    </string>
+    <string name="commentProductActivity_textView_titleGalleryCommnet">
+        تـصاویر ارسال شده
+    </string>
+
+
+    <string name="commentProductActivity_textView_btnChoosePicUpload">
+        انتخاب تصاویر
+    </string>
+    <string name="commentProductActivity_textView_titleListPicChoose">
+        لیست تصاویر انتخابی
+    </string>
+    <string name="commentProductActivity_textView_titleNotSelectedPic">
+        تصویری انتخاب نکرده اید
+    </string>
+    <string name="commentProductActivity_textView_btnSubmitCommentWithoutPic">
+        بدون تصویر، نظر را ارسال کن
+    </string>
+    <string name="commentProductActivity_textView_btnSubmitCommentWithPic">
+        ارسال نظر و آپلود تصاویر
+    </string>
+    <string name="commentProductActivity_textView_btnDeleteItemPicCommentPic">
+        حـذف
+    </string>
+
+
+    <string name="fragmentBasketInHomeActivity_textView_titleEmptyBasket">
+        سـبد خـرید شما خالی است
+    </string>
+    <string name="fragmentBasketInHomeActivity_textView_titleBasket">
+        سـبد خـرید شما
+    </string>
+    <string name="fragmentBasketInHomeActivity_textView_titleDataPriceBasket">
+        خلاصه سبد خرید
+    </string>
+    <string name="fragmentBasketInHomeActivity_textView_titleNumBasket">
+        تـعداد کـالاها:
+    </string>
+    <string name="fragmentBasketInHomeActivity_textView_titlePriceBasket">
+        قـمیت کـالاها:
+    </string>
+    <string name="fragmentBasketInHomeActivity_textView_titleOffBasket">
+        تـخفیف کـالاها:
+    </string>
+    <string name="fragmentBasketInHomeActivity_textView_titleTotalBasket">
+        هزینه سـبد خـرید:
+    </string>
+    <string name="fragmentBasketInHomeActivity_textView_noticeBasket">
+        کالاهای موجود در سبد شما ثبت و رزرو نشده اند، برای ثبت سفارش،مراحل بعدی را تکمیل نمایید.
+    </string>
+    <string name="fragmentBasketInHomeActivity_textView_gotoBasketActivity">
+       ادامه فرآیند خرید
+    </string>
+
+
+    <string name="recyclerViewListBasketInFirstPage_textView_titleColorSelected">
+       رنگ انتخابی:
+    </string>
+    <string name="recyclerViewListBasketInFirstPage_textView_titleNumSelected">
+       تعداد انتخابی
+    </string>
+    <string name="recyclerViewListBasketInFirstPage_textView_titlePassOffPriceProduct">
+       تـومان تـخفیف
+    </string>
+    <string name="recyclerViewListBasketInFirstPage_textView_titlePassOffProduct">
+       درصد
+    </string>
+    <string name="recyclerViewListBasketInFirstPage_textView_titlePassTotalPriceProduct">
+       تـومان
+    </string>
+
+
+
+
+    <string name="fragmentMenuProfile_textView_passNameClient">
+       عـزیز، خوش آمدید
+    </string>
+    <string name="fragmentMenuProfile_textView_titleBtnChangePassword">
+       تغییر رمز
+    </string>
+    <string name="fragmentMenuProfile_textView_titleBtnExitProfile">
+       خروج از حساب
+    </string>
+    <string name="fragmentMenuProfile_textView_titleNumPriceClient">
+       مـوجودی کـیف پـول:
+    </string>
+    <string name="fragmentMenuProfile_textView_passNumPriceClient">
+       تـومان
+    </string>
+    <string name="fragmentMenuProfile_textView_titleBtnProfileClient">
+       اطـلاعات کـاربری
+    </string>
+    <string name="fragmentMenuProfile_textView_titleBtnListOrderClient">
+       هـمه سفـارشات
+    </string>
+    <string name="fragmentMenuProfile_textView_titleBtnListFavoriteProductClient">
+        مـحصولات نـشان شده
+    </string>
+    <string name="fragmentMenuProfile_textView_titleBtnListCommentClient">
+        نـقد و نـظرات
+    </string>
+    <string name="fragmentMenuProfile_textView_titleBtnListCodeOffClient">
+        کـدهای تخفیف
+    </string>
+    <string name="fragmentMenuProfile_textView_titleBtnListAddressClient">
+        آدرس های من
+    </string>
+    <string name="fragmentMenuProfile_textView_titleBtnListFavoritesArticleClient">
+        مقالات مورد علاقه
+    </string>
+    <string name="fragmentMenuProfile_textView_titleBtnListMyMessageClient">
+        پـیغام های من
+    </string>
+    <string name="fragmentMenuProfile_textView_titleBtnUpgradeMyPriceClient">
+        افزایش موجودی
+    </string>
+
+
+    <string name="dialogFragmentSelectAvatarClient_textView_titleDialog">
+        انـتخاب آواتار
+    </string>
+
+
+    <string name="dialogFragmentChangePassword_textView_titleDialog">
+        تـغییر رمز کاربری
+    </string>
+    <string name="dialogFragmentChangePassword_textView_titleLastPassword">
+        رمـز عـبور سـابق
+    </string>
+    <string name="dialogFragmentChangePassword_textView_titleNewPassword">
+        رمـز عـبور جـدید
+    </string>
+    <string name="dialogFragmentChangePassword_textView_infoForgetLastPasword">
+        در صورت فراموشی رمز عبور سابق خود، با دکمه "رمز سابق خود را فراموش کرده ام!" زیر فرایند تغییر رمز عبور خود را طی نمایید.
+    </string>
+    <string name="dialogFragmentChangePassword_textView_titleBtnForgetPassword">
+        رمز سابق خود را فراموش کرده ام!
+    </string>
+    <string name="dialogFragmentChangePassword_textView_titleBtnSubNewPassword">
+        ثـبت درخـواست
+    </string>
+
+
+
+    <string name="fragmentProfilePanelOneClient_textView_titleFragment">
+        اصلاح اطلاعات کاربری
+    </string>
+    <string name="fragmentProfilePanelOneClient_textView_titleTabInfoClient">
+         اطلاعات کاربری
+    </string>
+    <string name="fragmentProfilePanelOneClient_textView_titleTabEmailClient">
+         ایمیل کاربری
+    </string>
+    <string name="fragmentProfilePanelOneClient_textView_titleNameClient">
+         نام
+    </string>
+    <string name="fragmentProfilePanelOneClient_textView_titleFamilyClient">
+         نام خانوادگی
+    </string>
+    <string name="fragmentProfilePanelOneClient_textView_titleCodemeliClient">
+         کـد مـلی
+    </string>
+    <string name="fragmentProfilePanelOneClient_textView_titlePhoneClient">
+         شمـاره تـلفن
+    </string>
+    <string name="fragmentProfilePanelOneClient_view_btnSubmitInfoClient">
+         ارسال اطلاعات کاربری
+    </string>
+
+
+    <string name="fragmentProfilePanelOneClient_textView_descChangeEmail">
+         کاربر گرامی، ایمیل جدیدی را که می خواهید استفاده کنید در فیلد زیر وارد نمایید
+    </string>
+    <string name="fragmentProfilePanelOneClient_textView_titleChangeEmail">
+         ایمیل جدید
+    </string>
+    <string name="fragmentProfilePanelOneClient_view_btnSubmitNewEmailClient">
+         ارسال درخواست
+    </string>
+
+
+
+    <string name="fragmentListOrderClient_textView_titleListOrderClients">
+        لیست سفارشات
+    </string>
+    <string name="fragmentListOrderClient_textView_titleTabSearchOrderClient">
+        جـستجـوی سفارشات
+    </string>
+    <string name="fragmentListOrderClient_textView_titleTabListOrderClient">
+        لیـست سفارشات
+    </string>
+
+
+    <string name="fragmentListOrderClient_textView_descSearchOrder">
+        برای یافتن سفارش مورد نظر، شماره رزرو سفارش را وارد نماید:
+    </string>
+    <string name="fragmentListOrderClient_textView_titleSearchOrder">
+        جـستجوی سـفارش
+    </string>
+    <string name="fragmentListOrderClient_textView_titleBtnSearchOrder">
+        جـستجو
+    </string>
+    <string name="fragmentListOrderClient_textView_titleListOrder">
+        لـیست سـفارشات
+    </string>
+    <string name="fragmentListOrderClient_textView_titleNotExistOrder">
+        سـفارشی وجود ندارد
+    </string>
+
+    <string name="recyclerViewListOrderClient_textView_titleResBasket">
+        شـماره رزرو:
+    </string>
+    <string name="recyclerViewListOrderClient_textView_titleDateBasket">
+        تـاریخ سفارش:
+    </string>
+    <string name="recyclerViewListOrderClient_textView_titlePriceBasket">
+        مـبلغ سفارش:
+    </string>
+    <string name="recyclerViewListOrderClient_textView_passValuePriceBasket">
+        تـومان
+    </string>
+
+
+    <string name="fragmentInfoOrderClient_textView_titlePage">
+        جـزئیات سفـارش
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleStatusOrder">
+        وضـعیت سفـارش
+    </string>
+    <string name="layoutStatusOrderClient_textView_titleNewOrder">
+        جـدید
+    </string>
+    <string name="layoutStatusOrderClient_textView_titleProcessOrder">
+        در حـال بـررسی
+    </string>
+    <string name="layoutStatusOrderClient_textView_titlePostOrder">
+        در انـتظار ارسـال
+    </string>
+    <string name="layoutStatusOrderClient_textView_titleEndPostOrder">
+        مـوصول شده
+    </string>
+    <string name="layoutStatusOrderClient_textView_titleCancelOrder">
+        سفارش فعلی لغو شده است
+    </string>
+
+    <string name="fragmentInfoOrderClient_textView_titleSelectStateOrder">
+        تعیین وضعیت سفارش
+    </string>
+    <string name="fragmentInfoOrderClient_textView_descriptionSelectStateOrder">
+         سفارش فعلی شما در صورت پرداخت نشدن تا آخر امروز، به حالت " لغو شده " تغییر خواهد یافت.
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleBtnStatePaymentOrder">
+        پـرداخت
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleBtnSCancelOrder">
+        درخواست لغو سفارش
+    </string>
+
+    <string name="fragmentInfoOrderClient_textView_titleAllBasketOrder">
+        مرسولات سفارش
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titlePriceProductBasketOrder">
+        هزینه محصولات:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titlePricePostBasketOrder">
+        هزینه پست/آماده سازی
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titlePriceTotalBasketOrder">
+        هزینه مرسوله
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleDateBasketOrder">
+        روز ارسال مرسوله
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleTimeBasketOrder">
+        ساعت ارسال مرسوله
+    </string>
+
+    <string name="fragmentInfoOrderClient_textView_titleInfoPaymentOrder">
+        اطلاعات پرداختی
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleResNumInfoPaymentOrder">
+        شماره رزرو:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleCodeOffInfoPaymentOrder">
+        کد تخفیف:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_passValueCodeOffInfoPaymentOrder">
+        درصـد
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titlePriceTotalProductInfoPaymentOrder">
+        هزینه کالاها:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titlePriceTotalPostInfoPaymentOrder">
+        هزینه پست:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titlePriceTotalInfoPaymentOrder">
+        هزینه سفارش:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleUserPriceInfoPaymentOrder">
+        موجودی:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleTotalInfoPaymentOrder">
+        مبلق قابل پرداخت:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_passPriceInfoPaymentOrder">
+        تـومـان
+    </string>
+
+    <string name="fragmentInfoOrderClient_textView_titleInfoTransactionOrder">
+        اطلاعات تراکنش
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleNumTransInfoTransactionOrder">
+        شماره خرید:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titlePaymentInfoTransactionOrder">
+        مبلغ پرداختی:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_passPaymentTransactionOrder">
+        تـومـان
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleDateInfoTransactionOrder">
+        زمان:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleResultInfoTransactionOrder">
+        نتیجه پرداخت:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_valueEnablePaymentResultInfoTransactionOrder">
+        پرداخت شده
+    </string>
+    <string name="fragmentInfoOrderClient_textView_valueDisablePaymentResultInfoTransactionOrder">
+        پرداخت نشده
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleMsgTitleInfoTransactionOrder">
+        عنوان:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleMsgResultInfoTransactionOrder">
+        نتیجه:
+    </string>
+
+
+
+    <string name="recyclerViewListBasketInPackageOrder_textView_titleRealPriceProduct">
+        قیمت واحد:
+    </string>
+    <string name="recyclerViewListBasketInPackageOrder_textView_passPriceProduct">
+        تـومـان
+    </string>
+    <string name="recyclerViewListBasketInPackageOrder_textView_passNumBasketProduct">
+        عـدد
+    </string>
+    <string name="recyclerViewListBasketInPackageOrder_textView_titleTotalPriceProduct">
+        قیمت کل:
+    </string>
+
+
+    <string name="fragmentInfoOrderClient_textView_titleInfoPostOrder">
+        آدرس پستی
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleTypePostInfoPostOrder">
+        روش ارسال:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titlePersonClientInfoPostOrder">
+        نام تحویل گیرنده:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleStoreClientInfoPostOrder">
+        نام فروشگاه:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titlePhoneInfoPostOrder">
+        شماره تماس:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleCityInfoPostOrder">
+        استان / شهر:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleCodePostInfoPostOrder">
+        کد پستی:
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleAddressInfoPostOrder">
+        آدرس:
+    </string>
+
+
+    <string name="recyclerViewListPackageBasket_textView_titleNumPackageOrder">
+        مرسوله شماره
+    </string>
+    <string name="recyclerViewListPackageBasket_textView_titleTotalProductPackage">
+        هزینه محصولات:
+    </string>
+    <string name="recyclerViewListPackageBasket_textView_titleTotalPostPackage">
+        هزینه پست:
+    </string>
+    <string name="recyclerViewListPackageBasket_textView_titleTotalPackage">
+        هزینه مرسوله:
+    </string>
+    <string name="recyclerViewListPackageBasket_textView_titleDatePostPackage">
+        روز ارسال:
+    </string>
+    <string name="recyclerViewListPackageBasket_textView_titleTimePostPackage">
+        ساعت ارسال:
+    </string>
+
+
+
+    <string name="fragmentInfoOrderClient_textView_titleUserCommentOrder">
+        نظر خواهی
+    </string>
+    <string name="fragmentInfoOrderClient_textView_descriptionUserCommentOrder">
+        با نظر خود درباره سفارش فوق، ما را در جهت خدمت دهی و رضایت مشتریان راهنمایی فرمایید
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleBtbSubmitUserCommentOrder">
+        ارسال نظر
+    </string>
+    <string name="fragmentInfoOrderClient_textView_titleLastUserComent">
+        نظر ارسال شده شما:
+    </string>
+
+
+
+    <string name="fragmentFavoritesProductClient_textView_titleListFavoritesProduct">
+        لـیست عـلاقه مـندی ها
+    </string>
+    <string name="fragmentFavoritesProductClient_textView_titleListCategoryFavoritesProduct">
+        لـیست دسته بندی ها
+    </string>
+    <string name="fragmentFavoritesProductClient_textView_titleListProductFavoritesProduct">
+        لـیست مارک شده ها
+    </string>
+    <string name="fragmentFavoritesProductClient_textView_passPriceProductFavoritesProduct">
+        تـومـان
+    </string>
+
+
+
+    <string name="fragmentCommentProductPanelFour_textView_titlePanelComment">
+        نـقد و نـظرات
+    </string>
+    <string name="fragmentCommentProductPanelFour_textView_titleListComment">
+        لـیست نـظرات شـما
+    </string>
+    <string name="fragmentCommentProductPanelFour_textView_titleEmptyListComment">
+         شما تا کنون، نظری را ثبت نکرده اید.
+    </string>
+
+
+
+    <string name="fragmentCodeOffClientPanel_textView_titleCodeOff">
+         کـدهای تـخفیف
+    </string>
+    <string name="fragmentCodeOffClientPanel_titleTabSearchCodeOff">
+         جستجوی کد
+    </string>
+    <string name="fragmentCodeOffClientPanel_titleTabListCodeOff">
+         لیست کد ها
+    </string>
+    <string name="fragmentCodeOffClientPanel_textView_descriptionSearchCodeOff">
+         کاربر گرامی، در صورتی که کد تخفیف مدنظر شما در لیست یافت نشد، می توایند از فیلد زیر وضعیت  کد فوق را بررسی نمایید.
+    </string>
+    <string name="fragmentCodeOffClientPanel_textView_titleSearchCodeOff">
+         جستجوی کد تخفیف
+    </string>
+    <string name="fragmentCodeOffClientPanel_textView_titleListCodeOff">
+         لیست کد های تخفیف
+    </string>
+    <string name="fragmentCodeOffClientPanel_textView_titleEmptyListCodeOff">
+         کد تخفیفی در لیست شما موجود نیست
+    </string>
+    <string name="fragmentCodeOffClientPanel_textView_passPercentCodeOff">
+         درصـد
+    </string>
+    <string name="fragmentCodeOffClientPanel_textView_btnSearchCodeOff">
+         بـررسی کد تـخفیف
+    </string>
+
+
+
+    <string name="fragmentAddress_textView_titleAddress">
+         آدرس های پـستی
+    </string>
+    <string name="fragmentAddress_textView_titleNewAddress">
+         آدرس های جـدید
+    </string>
+    <string name="fragmentAddress_textView_descriptionNewAddress">
+         برای ثبت آدرس جدید، روی دکمه زیر کلیک کنید (حداکثر 5 آدرس)
+    </string>
+    <string name="fragmentAddress_textView_titleBtnNewAddress">
+         افزودن آدرس جدید
+    </string>
+    <string name="fragmentAddress_textView_titleListAddress">
+         لیست آدرس های ثبت شده
+    </string>
+    <string name="recyclerViewListAddressClient_textView_titleAddressFamily">
+         نام تحویل گیرنده
+    </string>
+    <string name="recyclerViewListAddressClient_textView_titleAddress">
+         آدرس
+    </string>
+    <string name="recyclerViewListAddressClient_textView_titleAddressCodePost">
+         کدپستی
+    </string>
+    <string name="recyclerViewListAddressClient_textView_titleAddressPhone">
+          شماره تماس
+    </string>
+    <string name="recyclerViewListAddressClient_textView_titleBtnEditAddress">
+          اصلاح
+    </string>
+    <string name="recyclerViewListAddressClient_textView_titleBtnDeleteAddress">
+          حذف
+    </string>
+    <string name="recyclerViewListAddressClient_textView_titleEmptyListAddress">
+          آدرسی ثبت نشده است
+    </string>
+
+
+
+    <string name="dialogFragmentFormAddressClient_textView_titleAddAddressClent">
+          ثـبت آدرس جـدید
+    </string>
+    <string name="dialogFragmentFormAddressClient_textView_titleEditAddressClent">
+          اصلاح آدرس جـدید
+    </string>
+    <string name="dialogFragmentFormAddressClient_textView_titleDataAddressClient">
+          اطلاعات آدرس
+    </string>
+    <string name="dialogFragmentFormAddressClient_textView_titleBtnSubAddrssClient">
+          ثـبت اطـلاعات
+    </string>
+    <string name="dialogFragmentFormAddressClient_textView_titleFamilyGetAddressClient">
+          نام و نام خوانوادگی تحویل گیرنده
+    </string>
+    <string name="dialogFragmentFormAddressClient_textView_titlePhoneGetAddressClient">
+          شماره موبایل
+    </string>
+    <string name="dialogFragmentFormAddressClient_textView_titleCityGetAddressClient">
+          استان
+    </string>
+    <string name="dialogFragmentFormAddressClient_textView_titleCityPartGetAddressClient">
+          شهر
+    </string>
+    <string name="dialogFragmentFormAddressClient_textView_titleCodePostGetAddressClient">
+          کـد پستی
+    </string>
+    <string name="dialogFragmentFormAddressClient_textView_titleAddressGetAddressClient">
+          آدرس
+    </string>
+
+
+
+    <string name="fragmentFavoritesArticlePanel_textView_titlePage">
+          مقالات ذخیره شده
+    </string>
+    <string name="fragmentFavoritesArticlePanel_textView_titleListArticle">
+          مقالات
+    </string>
+    <string name="fragmentFavoritesArticlePanel_textView_titleEmptyListAddress">
+          مقاله ای ذخیره نشده است
+    </string>
+    <string name="recyclerViewListArticleFavorites_textView_btnDeleteItemArticle">
+          حـذف
+    </string>
+
+
+    <string name="fragmentMessageClientPanel_textView_titlePage">
+          پیام ها
+    </string>
+    <string name="fragmentMessageClientPanel_textView_titleListMessage">
+          لیست پیام ها
+    </string>
+    <string name="fragmentMessageClientPanel_textView_titleEmptyListMessage">
+          صندق پیام های شما خالیست
+    </string>
+    <string name="recyclerViewListMessageClient_textView_titleNewMassage">
+        جـدید
+    </string>
+
+
+
+
+    <string name="fragmentUserPaymentPanel_textView_titlePage">
+        افزایش موجودی
+    </string>
+    <string name="fragmentUserPaymentPanel_textView_titleRequest">
+        فرم درخواست
+    </string>
+    <string name="fragmentUserPaymentPanel_textView_DescriptionRequest">
+        نکته: حداقل مبلغ تراکنش 1,000 تومان می باشد
+    </string>
+    <string name="fragmentUserPaymentPanel_textView_titleRequestPrice">
+        مقدار موجودی درخواستی
+    </string>
+    <string name="fragmentUserPaymentPanel_textView_textRequestPrice">
+        معادل
+    </string>
+    <string name="fragmentUserPaymentPanel_textView_totalPrice">
+        با موجودی فعلی شما
+    </string>
+    <string name="fragmentUserPaymentPanel_textView_titleListPaymentBanks">
+        انتخاب درگاه پرداخت
+    </string>
+    <string name="fragmentUserPaymentPanel_textView_titleBtnPayment">
+        ادامه و پرداخت
+    </string>
+    <string name="fragmentUserPaymentPanel_textView_errorService">
+        سرویس مورد نظر در حال حاضر غیر فعال می باشد
+    </string>
+
+
+    <string name="fragmentUserPaymentPanel_textView_titleTabOne">
+        فاکتور
+    </string>
+    <string name="fragmentUserPaymentPanel_textView_titleTabTwo">
+        پرداخت
+    </string>
+    <string name="fragmentUserPaymentPanel_textView_titleTabThree">
+        نتیجه
+    </string>
+
+
+</resources>

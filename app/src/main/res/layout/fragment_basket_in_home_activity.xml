@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+
+    <LinearLayout
+        android:id="@+id/linearLayout_fragmentBasketInHomeActivity_layoutEmptyBasket"
+        android:layout_centerVertical="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:visibility="gone"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="125dp"
+            app:srcCompat="@drawable/icon_empty_basket_black"/>
+
+        <TextView
+            android:gravity="center"
+            android:text="@string/fragmentBasketInHomeActivity_textView_titleEmptyBasket"
+            style="@style/text_grey_x_large"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+
+
+
+
+
+    <RelativeLayout
+        android:id="@+id/relativeLayout_fragmentBasketInHomeActivity_layoutBasket"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_marginBottom="?actionBarSize"
+            android:fillViewport="true"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:background="@color/grey_200"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:background="@color/white"
+                    android:paddingVertical="@dimen/marginSurroundingStandard"
+                    android:paddingHorizontal="@dimen/marginSurroundingStandard"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:text="@string/fragmentBasketInHomeActivity_textView_titleBasket"
+                        style="@style/text_grey_medium"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        style="@style/line_separately"/>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerView_fragmentBasketInHomeActivity_listBasket"
+                        android:layout_marginTop="@dimen/marginCenterStandard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_marginTop="@dimen/marginForm"
+                    android:paddingVertical="@dimen/marginSurroundingStandard"
+                    android:paddingHorizontal="@dimen/marginSurroundingStandard"
+                    android:background="@color/white"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:text="@string/fragmentBasketInHomeActivity_textView_titleDataPriceBasket"
+                        style="@style/text_grey_medium"
+                        android:textStyle="bold"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        style="@style/line_separately"/>
+
+
+                    <LinearLayout
+                        android:layoutDirection="rtl"
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:orientation="horizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:text="@string/fragmentBasketInHomeActivity_textView_titleNumBasket"
+                            style="@style/text_blue_medium"
+                            android:layout_weight="0.5"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"/>
+
+                        <TextView
+                            android:id="@+id/textView_fragmentBasketInHomeActivity_valNumProduct"
+                            tools:text="1"
+                            style="@style/text_grey_medium"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:layout_weight="1"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"/>
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layoutDirection="rtl"
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:orientation="horizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:text="@string/fragmentBasketInHomeActivity_textView_titlePriceBasket"
+                            style="@style/text_blue_medium"
+                            android:layout_weight="0.5"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"/>
+
+                        <TextView
+                            android:id="@+id/textView_fragmentBasketInHomeActivity_valPriceProduct"
+                            tools:text="1.000.000 تومان"
+                            style="@style/text_grey_medium"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:layout_weight="1"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"/>
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layoutDirection="rtl"
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:orientation="horizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:text="@string/fragmentBasketInHomeActivity_textView_titleOffBasket"
+                            style="@style/text_blue_medium"
+                            android:layout_weight="0.5"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"/>
+
+                        <TextView
+                            android:id="@+id/textView_fragmentBasketInHomeActivity_valOffProduct"
+                            tools:text="1.000.000 تومان"
+                            style="@style/text_red_medium"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:layout_weight="1"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"/>
+
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        style="@style/line_separately"/>
+
+                    <LinearLayout
+                        android:layoutDirection="rtl"
+                        android:layout_marginVertical="@dimen/marginCenterStandard"
+                        android:orientation="horizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:text="@string/fragmentBasketInHomeActivity_textView_titleTotalBasket"
+                            style="@style/text_blue_medium"
+                            android:layout_weight="0.5"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"/>
+
+                        <TextView
+                            android:id="@+id/textView_fragmentBasketInHomeActivity_valTotalProduct"
+                            tools:text="1.000.000 تومان"
+                            style="@style/text_grey_medium"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:layout_weight="1"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"/>
+
+
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <RelativeLayout
+                    android:layout_marginVertical="@dimen/marginCenterStandard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:id="@+id/imageView_fragmentBasketInHomeActivity_noticeIcon"
+                        android:layout_centerVertical="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:srcCompat="@drawable/icon_notice_black"/>
+
+                    <TextView
+                        android:layout_alignParentTop="true"
+                        android:layout_toLeftOf="@+id/imageView_fragmentBasketInHomeActivity_noticeIcon"
+                        android:layout_marginRight="@dimen/marginSurroundingStandard"
+                        android:text="@string/fragmentBasketInHomeActivity_textView_noticeBasket"
+                        style="@style/text_grey_medium"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </RelativeLayout>
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentLeft="true"
+            app:cardElevation="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="?actionBarSize">
+
+            <LinearLayout
+                android:layoutDirection="rtl"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView_fragmentBasketInHomeActivity_btnGotoBasketActivity"
+                    android:layout_marginVertical="@dimen/marginSurroundingStandard"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    app:cardBackgroundColor="@color/lightBlue_500"
+                    app:cardCornerRadius="@dimen/cardView_radiusLow"
+                    android:clickable="true"
+                    android:foreground="?android:selectableItemBackground"
+                    android:layout_weight="2"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <TextView
+                        android:text="@string/fragmentBasketInHomeActivity_textView_gotoBasketActivity"
+                        style="@style/text_white_large"
+                        android:gravity="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"/>
+
+                </androidx.cardview.widget.CardView>
+
+                <TextView
+                    android:id="@+id/textView_fragmentBasketInHomeActivity_txtTotalOrder"
+                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                    tools:text="2.500.000 تومان"
+                    style="@style/text_red_x_large"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"/>
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+    </RelativeLayout>
+
+
+
+
+
+
+    <include
+        android:id="@+id/fragmentBasketInHomeActivity_checkNet"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentBottom="true"
+        layout="@layout/layout_loading_data"
+        android:layout_width="match_parent"
+        android:translationZ="2dp"
+        android:layout_height="match_parent"/>
+
+
+
+</RelativeLayout>

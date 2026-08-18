@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/item_menuSortSearchComment_itemOne"
+        android:title="@string/productActivity_textView_listComment_sortOne" />
+
+    <item android:id="@+id/item_menuSortSearchComment_itemTwo"
+        android:title="@string/productActivity_textView_listComment_sortTwo" />
+
+    <item android:id="@+id/item_menuSortSearchComment_itemThree"
+        android:title="@string/productActivity_textView_listComment_sortThree" />
+
+</menu>

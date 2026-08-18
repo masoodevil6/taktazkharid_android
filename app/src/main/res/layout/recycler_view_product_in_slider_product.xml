@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardView_recyclerViewProductInSliderProduct_itemProduct"
+    app:cardCornerRadius="5dp"
+    app:cardBackgroundColor="@color/grey_200"
+    android:layout_margin="@dimen/marginSurroundingStandard"
+    android:layout_gravity="right"
+    android:clickable="true"
+    android:foreground="?android:selectableItemBackground"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imageView_recyclerViewProductInSliderProduct_imgProduct"
+            android:background="@color/white"
+            android:layout_weight="1"
+            android:layout_margin="@dimen/marginSurroundingStandard"
+            android:layout_width="150dp"
+            android:layout_height="150dp"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewProductInSliderProduct_titleProductFa"
+            android:layout_gravity="center"
+            android:layout_margin="@dimen/marginCenterStandard"
+            android:ellipsize="end"
+            android:gravity="center"
+            tools:text="asd1 asd2 asd2 asd3"
+            style="@style/text_grey_medium"
+            android:minLines="2"
+            android:maxLines="2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:layout_marginRight="@dimen/marginCenterStandard"
+            android:layout_marginLeft="@dimen/marginCenterStandard"
+            style="@style/line_separately"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewProductInSliderProduct_titleProductEn"
+            android:layout_gravity="center"
+            android:layout_margin="@dimen/marginCenterStandard"
+            android:ellipsize="end"
+            android:gravity="center"
+            tools:text="asd1 asd2 asd2 asd3"
+            style="@style/text_grey_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewResultSearchProduct_totalPriceProduct"
+            android:background="@drawable/drawable_green_total_price"
+            android:layout_gravity="center"
+            android:gravity="center"
+            tools:text="1.000.000 تومان"
+            style="@style/text_white_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <FrameLayout
+            android:id="@+id/frameLayout_recyclerViewResultSearchProduct_realPriceProduct"
+            android:background="@drawable/drawable_red_real_price"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/textView_recyclerViewResultSearchProduct_realPriceProduct"
+                android:background="@drawable/drawable_line_throug_price"
+                android:layout_gravity="center"
+                android:gravity="center"
+                tools:text="1.000.000 تومان"
+                style="@style/text_white_medium"
+                android:paddingRight="@dimen/marginSurroundingStandard"
+                android:paddingLeft="@dimen/marginSurroundingStandard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+
+
+
+
+</androidx.cardview.widget.CardView>

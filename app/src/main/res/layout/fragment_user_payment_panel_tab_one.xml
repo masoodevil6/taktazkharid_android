@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@color/grey_200"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:id="@+id/relativeLayout_fragmentUserPaymentPanel_formRequestPayment"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_alignParentTop="true"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentRight="true"
+                android:layout_above="@+id/cardView_fragmentUserPaymentPanel_formBtnUserPayment"
+                android:fillViewport="true"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+
+                        <TextView
+                            android:layout_marginTop="@dimen/marginSurroundingStandard"
+                            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                            style="@style/text_grey_medium"
+                            android:gravity="right"
+                            android:text="@string/fragmentUserPaymentPanel_textView_titleRequest"
+                            android:padding="@dimen/marginCenterStandard"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"/>
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:layout_marginTop="@dimen/marginCenterStandard"
+                            android:paddingBottom="@dimen/marginCenterStandard"
+                            android:background="@color/white"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+
+                            <TextView
+                                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                                style="@style/text_grey_medium"
+                                android:gravity="right"
+                                android:text="@string/fragmentUserPaymentPanel_textView_titleRequestPrice"
+                                android:padding="@dimen/marginCenterStandard"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"/>
+
+                            <EditText
+                                android:id="@+id/editText_fragmentUserPaymentPanel_valRequestPrice"
+                                style="@style/editText_gray_large"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                                android:layout_marginVertical="@dimen/marginCenterStandard"
+                                android:gravity="center"
+                                android:hint="@string/fragmentUserPaymentPanel_textView_titleRequestPrice"
+                                android:inputType="number"
+                                android:paddingLeft="50dp"
+                                android:text="1000"
+                                tools:ignore="TextFields" />
+
+
+                            <TextView
+                                android:layout_marginTop="@dimen/marginCenterStandard"
+                                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                                style="@style/text_red_medium"
+                                android:gravity="right"
+                                android:text="@string/fragmentUserPaymentPanel_textView_DescriptionRequest"
+                                android:padding="@dimen/marginCenterStandard"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"/>
+
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="1dp"
+                                style="@style/line_shine_separately"/>
+
+
+
+
+                            <TextView
+                                android:layout_marginTop="@dimen/marginCenterStandard"
+                                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                                style="@style/text_grey_medium"
+                                android:gravity="right"
+                                android:text="@string/fragmentUserPaymentPanel_textView_textRequestPrice"
+                                android:padding="@dimen/marginCenterStandard"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"/>
+
+                            <TextView
+                                android:id="@+id/textView_fragmentUserPaymentPanel_valTextRequestPrice"
+                                android:layout_marginTop="@dimen/marginCenterStandard"
+                                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                                style="@style/text_blue_medium"
+                                android:gravity="left"
+                                tools:text="1.000"
+                                android:padding="@dimen/marginCenterStandard"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"/>
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="1dp"
+                                style="@style/line_shine_separately"/>
+
+
+
+
+                            <TextView
+                                android:layout_marginTop="@dimen/marginCenterStandard"
+                                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                                style="@style/text_grey_medium"
+                                android:gravity="right"
+                                android:text="@string/fragmentUserPaymentPanel_textView_totalPrice"
+                                android:padding="@dimen/marginCenterStandard"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"/>
+
+                            <TextView
+                                android:id="@+id/textView_fragmentUserPaymentPanel_valTotalPrice"
+                                android:layout_marginTop="@dimen/marginCenterStandard"
+                                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                                style="@style/text_blue_medium"
+                                android:gravity="left"
+                                tools:text="1.000"
+                                android:padding="@dimen/marginCenterStandard"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"/>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                                style="@style/text_grey_medium"
+                                android:gravity="right"
+                                android:text="@string/fragmentUserPaymentPanel_textView_titleListPaymentBanks"
+                                android:padding="@dimen/marginCenterStandard"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"/>
+
+
+                            <LinearLayout
+                                android:orientation="vertical"
+                                android:layout_marginTop="@dimen/marginCenterStandard"
+                                android:paddingBottom="@dimen/marginCenterStandard"
+                                android:background="@color/white"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent">
+
+                                <androidx.recyclerview.widget.RecyclerView
+                                    android:id="@+id/recyclerView_fragmentUserPaymentPanel_listPayment"
+                                    android:layout_marginVertical="@dimen/marginCenterStandard"
+                                    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                                    android:layoutDirection="rtl"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"/>
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+
+                    </RelativeLayout>
+
+                </LinearLayout>
+
+            </androidx.core.widget.NestedScrollView>
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardView_fragmentUserPaymentPanel_formBtnUserPayment"
+                android:layout_alignParentBottom="true"
+                android:layout_width="match_parent"
+                android:layout_height="?android:actionBarSize">
+
+                <include
+                    android:layout_margin="@dimen/marginSurroundingStandard"
+                    android:id="@+id/layout_fragmentUserPaymentPanel_btnUserPayment"
+                    layout="@layout/layout_button_submit"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+
+            </androidx.cardview.widget.CardView>
+
+        </RelativeLayout>
+
+
+
+
+        <LinearLayout
+            android:id="@+id/linearLayout_fragmentUserPaymentPanel_formErrorService"
+            android:background="@color/white"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                app:srcCompat="@drawable/icon_error_red"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/marginForm"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+                android:gravity="center"
+                android:text="@string/fragmentUserPaymentPanel_textView_errorService"
+                style="@style/text_grey_large"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+
+
+
+        <include
+            android:id="@+id/layout_fragmentUserPaymentPanel_checkNet"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentBottom="true"
+            layout="@layout/layout_loading_data"
+            android:layout_width="match_parent"
+            android:translationZ="2dp"
+            android:layout_height="match_parent"/>
+
+    </RelativeLayout>
+
+</LinearLayout>

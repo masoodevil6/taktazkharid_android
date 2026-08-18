@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:id="@+id/cardView_recyclerViewListProductForComparision_itemProduct"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="right"
+    app:cardCornerRadius="10dp"
+    app:cardBackgroundColor="@color/grey_100"
+    android:clickable="true"
+    android:foreground="?android:selectableItemBackground"
+    android:layout_marginVertical="@dimen/marginSurroundingStandard"
+    android:layout_marginHorizontal="@dimen/marginCenterStandard"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_margin="@dimen/marginCenterStandard"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListProductForComparision_titleProduct"
+            android:gravity="center"
+            tools:text="نام محصول "
+            android:minLines="2"
+            android:maxLines="2"
+            android:ellipsize="end"
+            style="@style/text_grey_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+        <ImageView
+            android:id="@+id/imageView_recyclerViewListProductForComparision_imgProduct"
+            android:background="@color/white"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:layout_gravity="center"
+            android:layout_width="150dp"
+            android:layout_height="150dp"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListProductForComparision_totalPriceProduct"
+            android:background="@drawable/drawable_green_total_price"
+            android:layout_gravity="center"
+            android:gravity="center"
+            tools:text="1.000.000 تومان"
+            style="@style/text_white_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <FrameLayout
+            android:id="@+id/frameLayout_recyclerViewListProductForComparision_realPriceProduct"
+            android:background="@drawable/drawable_red_real_price"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/textView_recyclerViewListProductForComparision_realPriceProduct"
+                android:background="@drawable/drawable_line_throug_price"
+                android:layout_gravity="center"
+                android:gravity="center"
+                tools:text="1.000.000 تومان"
+                style="@style/text_white_medium"
+                android:paddingRight="@dimen/marginSurroundingStandard"
+                android:paddingLeft="@dimen/marginSurroundingStandard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+
+
+</androidx.cardview.widget.CardView>

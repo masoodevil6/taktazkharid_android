@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:background="@color/white"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/TextView_fragmentStepOneSubComment_titleProductFa"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:layout_marginBottom="@dimen/marginCenterStandard"
+            tools:text="نام فارسی محصول"
+            android:gravity="center"
+            style="@style/text_blue_large"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:layout_below="@+id/TextView_fragmentStepOneSubComment_titleProductFa"
+            style="@style/line_shine_separately"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+        <TextView
+            android:id="@+id/TextView_fragmentStepOneSubComment_titleProductEn"
+            android:layout_below="@+id/TextView_fragmentStepOneSubComment_titleProductFa"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:layout_marginBottom="@dimen/marginCenterStandard"
+            tools:text="title product en"
+            android:gravity="center"
+            style="@style/text_grey_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <ImageView
+            android:id="@+id/ImageView_fragmentStepOneSubComment_imgProduct"
+            android:layout_below="@+id/TextView_fragmentStepOneSubComment_titleProductEn"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:layout_width="match_parent"
+            android:layout_height="210dp"/>
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView_fragmentStepOneSubComment_listParamsComment"
+            android:layout_below="@+id/ImageView_fragmentStepOneSubComment_imgProduct"
+            android:layoutDirection="rtl"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+
+
+
+        <TextView
+            android:id="@+id/TextView_fragmentStepOneSubComment_titleComment"
+            android:layout_below="@+id/recyclerView_fragmentStepOneSubComment_listParamsComment"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:text="@string/commentProductActivity_textView_stepOne_titleComment"
+            android:gravity="right"
+            style="@style/text_grey_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:layout_below="@+id/TextView_fragmentStepOneSubComment_titleComment"
+            style="@style/line_separately"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+        <EditText
+            android:id="@+id/editView_fragmentStepOneSubComment_valueTitleComment"
+            android:layout_below="@+id/TextView_fragmentStepOneSubComment_titleComment"
+            android:background="@drawable/drawable_border_item_color_selected"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:layout_marginBottom="@dimen/marginCenterStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:paddingHorizontal="@dimen/marginSurroundingStandard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text|textMultiLine"
+            android:gravity="top"/>
+
+
+
+
+
+        <TextView
+            android:id="@+id/TextView_fragmentStepOneSubComment_textComment"
+            android:layout_below="@+id/editView_fragmentStepOneSubComment_valueTitleComment"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:text="@string/commentProductActivity_textView_stepOne_textComment"
+            android:gravity="right"
+            style="@style/text_grey_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:layout_below="@+id/TextView_fragmentStepOneSubComment_textComment"
+            style="@style/line_separately"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+        <EditText
+            android:id="@+id/editView_fragmentStepOneSubComment_valueTextComment"
+            android:layout_below="@+id/TextView_fragmentStepOneSubComment_textComment"
+            android:background="@drawable/drawable_border_item_color_selected"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:layout_marginBottom="@dimen/marginCenterStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:paddingHorizontal="@dimen/marginSurroundingStandard"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:inputType="text|textMultiLine"
+            android:gravity="top"/>
+
+
+
+
+
+        <TextView
+            android:id="@+id/TextView_fragmentStepOneSubComment_offerComment"
+            android:layout_below="@+id/editView_fragmentStepOneSubComment_valueTextComment"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:text="@string/commentProductActivity_textView_stepOne_offerComment"
+            android:gravity="right"
+            style="@style/text_grey_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:layout_below="@+id/TextView_fragmentStepOneSubComment_offerComment"
+            style="@style/line_separately"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+        <Spinner
+            android:id="@+id/spinner_fragmentStepOneSubComment_valueOfferComment"
+            android:layout_below="@+id/TextView_fragmentStepOneSubComment_offerComment"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:paddingHorizontal="@dimen/marginSurroundingStandard"
+            android:paddingVertical="@dimen/marginCenterStandard"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:layout_marginBottom="@dimen/marginCenterStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:background="@drawable/drawable_border_item_color_selected"
+            android:gravity="center"
+            style="@style/text_grey_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+
+
+
+
+        <TextView
+            android:id="@+id/TextView_fragmentStepOneSubComment_titlePostiveComment"
+            android:layout_below="@+id/spinner_fragmentStepOneSubComment_valueOfferComment"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:text="@string/commentProductActivity_textView_stepOne_titlePostiveComment"
+            android:gravity="right"
+            style="@style/text_grey_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:layout_below="@+id/TextView_fragmentStepOneSubComment_titlePostiveComment"
+            style="@style/line_separately"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView_fragmentStepOneSubComment_listPostiveComment"
+            android:layout_below="@+id/TextView_fragmentStepOneSubComment_titlePostiveComment"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:layout_marginBottom="@dimen/marginCenterStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:layoutDirection="rtl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+
+
+
+
+
+
+        <TextView
+            android:id="@+id/TextView_fragmentStepOneSubComment_titleNegativeComment"
+            android:layout_below="@+id/recyclerView_fragmentStepOneSubComment_listPostiveComment"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:layout_marginVertical="@dimen/marginCenterStandard"
+            android:text="@string/commentProductActivity_textView_stepOne_titlePostiveComment"
+            android:gravity="right"
+            style="@style/text_grey_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:layout_below="@+id/TextView_fragmentStepOneSubComment_titleNegativeComment"
+            style="@style/line_separately"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView_fragmentStepOneSubComment_listNegativeComment"
+            android:layout_below="@+id/TextView_fragmentStepOneSubComment_titleNegativeComment"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:layout_marginBottom="@dimen/marginCenterStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:layoutDirection="rtl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardView_productCommentActivity_btnSubmitCommentProduct"
+            android:layout_below="@+id/recyclerView_fragmentStepOneSubComment_listNegativeComment"
+            android:layout_marginVertical="@dimen/marginSurroundingStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:clickable="true"
+            android:foreground="?android:selectableItemBackground"
+            app:cardBackgroundColor="@color/lightBlue_500"
+            app:cardCornerRadius="5dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="@string/commentProductActivity_textView_stepOne_btnSubmitComment"
+                android:layout_margin="@dimen/marginSurroundingStandard"
+                style="@style/text_white_large"
+                android:gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </androidx.cardview.widget.CardView>
+
+
+    </RelativeLayout>
+
+
+</ScrollView>

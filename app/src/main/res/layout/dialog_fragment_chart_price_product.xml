@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_fragmentDialogChartPriceProduct_top"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/linearLayout_fragmentDialogChartPriceProduct_formTopData"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentLeft="true"
+            android:orientation="horizontal"
+            android:layoutDirection="rtl"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize">
+
+            <ImageView
+                android:id="@+id/imageView_fragmentDialogGallery_btnBack"
+                android:layout_gravity="center_vertical"
+                android:layout_marginRight="@dimen/marginSurroundingStandard"
+                app:srcCompat="@drawable/icon_back_black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                tools:ignore="VectorDrawableCompat" />
+
+            <TextView
+                style="@style/text_grey_x_large"
+                android:gravity="center_vertical|center_horizontal"
+                android:text="@string/productActivity_textView_btnShowChartPriceProduct"
+                android:padding="@dimen/marginCenterStandard"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+
+    <ProgressBar
+        android:id="@+id/progressBar_fragmentDialogChartPriceProduct_loadingGatData"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/cardView_fragmentDialogChartPriceProduct_top"
+        android:indeterminateTint="@color/lightBlue_500"
+        android:layout_alignParentBottom="true"
+        android:layout_centerInParent="true" />
+
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/cardView_fragmentDialogChartPriceProduct_top"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentLeft="true"
+        android:gravity="center"
+        android:weightSum="100">
+
+        <com.github.mikephil.charting.charts.LineChart
+            android:id="@+id/chartView_fragmentDialogChartPriceProduct_chartChangePrice"
+            android:visibility="gone"
+            android:layout_margin="@dimen/marginDoubleSurroundingStandard"
+            android:layout_width="match_parent"
+            android:layout_weight="50"
+            android:layout_height="0dp"
+            android:layout_gravity="center_vertical"/>
+
+    </LinearLayout>
+
+
+
+
+
+
+</RelativeLayout>

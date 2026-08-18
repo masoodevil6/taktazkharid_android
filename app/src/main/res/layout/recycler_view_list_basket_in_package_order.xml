@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imageView_recyclerViewListBasketInPackageOrder_imgProduct"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentRight="true"
+            android:layout_margin="@dimen/cardView_radiusMedium"
+            android:layout_width="100dp"
+            android:layout_height="100dp"/>
+
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInPackageOrder_titleProduct"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListBasketInPackageOrder_imgProduct"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:layout_marginHorizontal="@dimen/marginCenterStandard"
+            android:ellipsize="end"
+            android:gravity="center"
+            tools:text="asd1 asd2 asd2 asd3"
+            style="@style/text_grey_medium"
+            android:minLines="2"
+            android:maxLines="2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+        <View
+            android:id="@+id/view_recyclerViewListBasketInPackageOrder_lineUnderTitleProduct"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListBasketInPackageOrder_imgProduct"
+            android:layout_below="@+id/textView_recyclerViewListBasketInPackageOrder_titleProduct"
+            style="@style/line_shine_separately"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInPackageOrder_numBasketProduct"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListBasketInPackageOrder_imgProduct"
+            android:layout_below="@+id/view_recyclerViewListBasketInPackageOrder_lineUnderTitleProduct"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:ellipsize="end"
+            android:gravity="center"
+            tools:text="asd1 asd2 asd2 asd3"
+            style="@style/text_grey_medium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:id="@+id/view_recyclerViewListBasketInPackageOrder_lineUnderNumBasketProduct"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListBasketInPackageOrder_imgProduct"
+            android:layout_below="@+id/textView_recyclerViewListBasketInPackageOrder_numBasketProduct"
+            style="@style/line_shine_separately"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+
+
+
+
+
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInPackageOrder_titleRealPriceProduct"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListBasketInPackageOrder_imgProduct"
+            android:layout_below="@+id/view_recyclerViewListBasketInPackageOrder_lineUnderNumBasketProduct"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:gravity="center"
+            android:text="@string/recyclerViewListBasketInPackageOrder_textView_titleRealPriceProduct"
+            style="@style/text_blue_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInPackageOrder_realPriceProduct"
+            android:layout_toLeftOf="@+id/textView_recyclerViewListBasketInPackageOrder_titleRealPriceProduct"
+            android:layout_below="@+id/view_recyclerViewListBasketInPackageOrder_lineUnderNumBasketProduct"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:gravity="center"
+            tools:text="1.200.000"
+            android:background="@drawable/drawable_line_throug_black_price"
+            style="@style/text_red_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInPackageOrder_offPriceProduct"
+            android:layout_toLeftOf="@+id/textView_recyclerViewListBasketInPackageOrder_titleRealPriceProduct"
+            android:layout_below="@+id/textView_recyclerViewListBasketInPackageOrder_realPriceProduct"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginRight="@dimen/marginMidForm"
+            android:gravity="center"
+            tools:text="1.200.000"
+            style="@style/text_grey_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInPackageOrder_passPriceProduct"
+            android:layout_toLeftOf="@+id/textView_recyclerViewListBasketInPackageOrder_offPriceProduct"
+            android:layout_below="@+id/textView_recyclerViewListBasketInPackageOrder_realPriceProduct"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginRight="@dimen/marginSurroundingStandard"
+            android:gravity="center"
+            android:text="@string/recyclerViewListBasketInPackageOrder_textView_passPriceProduct"
+            style="@style/text_grey_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:id="@+id/view_recyclerViewListBasketInPackageOrder_lineUnderRealPriceProduct"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListBasketInPackageOrder_imgProduct"
+            android:layout_below="@+id/textView_recyclerViewListBasketInPackageOrder_passPriceProduct"
+            style="@style/line_shine_separately"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+
+
+
+
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInPackageOrder_titleTotalPriceProduct"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListBasketInPackageOrder_imgProduct"
+            android:layout_below="@+id/view_recyclerViewListBasketInPackageOrder_lineUnderRealPriceProduct"
+            android:layout_marginVertical="@dimen/marginSurroundingStandard"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            android:gravity="center"
+            android:text="@string/recyclerViewListBasketInPackageOrder_textView_titleTotalPriceProduct"
+            style="@style/text_blue_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInPackageOrder_totalPriceProduct"
+            android:layout_toLeftOf="@+id/textView_recyclerViewListBasketInPackageOrder_titleTotalPriceProduct"
+            android:layout_below="@+id/view_recyclerViewListBasketInPackageOrder_lineUnderRealPriceProduct"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:gravity="center"
+            tools:text="1.200.000"
+            android:background="@drawable/drawable_line_throug_black_price"
+            style="@style/text_red_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInPackageOrder_offTotalPriceProduct"
+            android:layout_toLeftOf="@+id/textView_recyclerViewListBasketInPackageOrder_titleTotalPriceProduct"
+            android:layout_below="@+id/textView_recyclerViewListBasketInPackageOrder_totalPriceProduct"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:layout_marginRight="@dimen/marginMidForm"
+            android:gravity="center"
+            tools:text="1.200.000"
+            style="@style/text_grey_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListBasketInPackageOrder_passTotalPriceProduct"
+            android:layout_toLeftOf="@+id/textView_recyclerViewListBasketInPackageOrder_offTotalPriceProduct"
+            android:layout_below="@+id/textView_recyclerViewListBasketInPackageOrder_totalPriceProduct"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:layout_marginRight="@dimen/marginSurroundingStandard"
+            android:gravity="center"
+            android:text="@string/recyclerViewListBasketInPackageOrder_textView_passPriceProduct"
+            style="@style/text_grey_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </RelativeLayout>
+
+
+
+</androidx.cardview.widget.CardView>

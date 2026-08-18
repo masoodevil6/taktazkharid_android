@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    android:id="@+id/cardView_recyclerViewListOrderClient_itemOrder"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_marginVertical="@dimen/marginCenterStandard"
+    android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+    android:clickable="true"
+    android:foreground="?android:selectableItemBackground"
+    app:cardCornerRadius="@dimen/cardView_radiusMedium"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_margin="@dimen/marginCenterStandard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardView_recyclerViewListOrderClient_formStateOrder"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentLeft="true"
+            android:layout_marginHorizontal="@dimen/marginSurroundingStandard"
+            app:cardCornerRadius="@dimen/cardView_radiusLow"
+            app:cardBackgroundColor="@color/yellow_700"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/textView_recyclerViewListOrderClient_valueStateBasket"
+                android:layout_below="@+id/imageView_recyclerViewListOrderClient_iconBasket"
+                android:layout_alignParentRight="true"
+                android:layout_marginRight="@dimen/marginCenterStandard"
+                tools:text="در انتظار پرداخت"
+                style="@style/text_white_medium"
+                android:gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </androidx.cardview.widget.CardView>
+
+
+
+
+        <ImageView
+            android:id="@+id/imageView_recyclerViewListOrderClient_iconBasket"
+            android:layout_alignParentRight="true"
+            android:layout_below="@+id/cardView_recyclerViewListOrderClient_formStateOrder"
+            android:layout_marginTop="@dimen/marginSurroundingStandard"
+            android:paddingVertical="@dimen/marginMidForm"
+            android:background="@color/grey_300"
+            android:layout_marginRight="@dimen/marginSurroundingStandard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:srcCompat="@drawable/icon_basket_black"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListOrderClient_titleResBasket"
+            android:layout_below="@+id/cardView_recyclerViewListOrderClient_formStateOrder"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListOrderClient_iconBasket"
+            android:layout_marginRight="@dimen/marginCenterStandard"
+            android:text="@string/recyclerViewListOrderClient_textView_titleResBasket"
+            style="@style/text_grey_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListOrderClient_valueResBasket"
+            android:layout_below="@+id/cardView_recyclerViewListOrderClient_formStateOrder"
+            android:layout_alignParentLeft="true"
+            android:layout_toLeftOf="@+id/textView_recyclerViewListOrderClient_titleResBasket"
+            android:layout_marginLeft="@dimen/marginCenterStandard"
+            tools:text="1253651155_xds54"
+            android:gravity="center"
+            style="@style/text_blue_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+
+
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListOrderClient_titleDateBasket"
+            android:layout_below="@+id/textView_recyclerViewListOrderClient_titleResBasket"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListOrderClient_iconBasket"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginRight="@dimen/marginCenterStandard"
+            android:text="@string/recyclerViewListOrderClient_textView_titleDateBasket"
+            style="@style/text_grey_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListOrderClient_valueDateBasket"
+            android:layout_below="@+id/textView_recyclerViewListOrderClient_titleResBasket"
+            android:layout_toLeftOf="@+id/textView_recyclerViewListOrderClient_titleDateBasket"
+            android:layout_alignParentLeft="true"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginLeft="@dimen/marginCenterStandard"
+            tools:text="25 آذر 1401"
+            android:gravity="center"
+            style="@style/text_blue_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListOrderClient_titlePriceBasket"
+            android:layout_below="@+id/textView_recyclerViewListOrderClient_titleDateBasket"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListOrderClient_iconBasket"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginRight="@dimen/marginCenterStandard"
+            android:text="@string/recyclerViewListOrderClient_textView_titlePriceBasket"
+            style="@style/text_grey_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListOrderClient_valuePriceBasket"
+            android:layout_below="@+id/textView_recyclerViewListOrderClient_valueDateBasket"
+            android:layout_toLeftOf="@+id/textView_recyclerViewListOrderClient_titlePriceBasket"
+            android:layout_alignParentLeft="true"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginLeft="@dimen/marginCenterStandard"
+            tools:text="2.500.000 تومان"
+            android:gravity="center"
+            style="@style/text_blue_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

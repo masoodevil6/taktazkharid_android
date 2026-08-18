@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layoutDirection="rtl"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        app:srcCompat="@drawable/icon_map_nav_black"
+        android:layout_marginTop="@dimen/marginSurroundingStandard"
+        android:layout_marginRight="@dimen/marginSurroundingStandard"
+        android:layout_marginBottom="@dimen/marginCenterStandard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:ignore="VectorDrawableCompat" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView_layoutNav_listNav"
+        android:layout_marginTop="@dimen/marginMidCenterStandard"
+        android:layout_marginRight="@dimen/marginSurroundingStandard"
+        android:layout_marginLeft="@dimen/marginSurroundingStandard"
+        android:layout_marginBottom="@dimen/marginSurroundingStandard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

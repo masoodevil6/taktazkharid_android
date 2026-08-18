@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical"
+    android:background="@color/grey_200"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView_fragmentUserPaymentPanel_formNav"
+        app:cardBackgroundColor="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layoutDirection="rtl"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize">
+
+                <ImageView
+                    android:id="@+id/imageView_fragmentUserPaymentPanel_btnBack"
+                    android:layout_gravity="center"
+                    android:layout_marginRight="@dimen/marginSurroundingStandard"
+                    app:srcCompat="@drawable/icon_back_black"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    tools:ignore="VectorDrawableCompat" />
+
+
+                <TextView
+                    style="@style/text_grey_x_large"
+                    android:gravity="center"
+                    android:text="@string/fragmentUserPaymentPanel_textView_titlePage"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+
+            </LinearLayout>
+
+
+            <com.aceinteract.android.stepper.StepperNavigationView
+                android:id="@+id/stepperNavigation_fragmentUserPaymentPanel_stepper"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:stepperItems="@menu/menu_stepper_payment_user_panel"
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                android:layout_marginBottom="@dimen/marginCenterStandard"
+                app:stepperTextSize="@dimen/textSizeMedium"
+                app:stepperWidgetColor="@color/lightBlue_800"
+                app:stepperType="tab_numbered" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+    <FrameLayout
+        android:id="@+id/frameLayout_fragmentUserPaymentPanel_formFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>

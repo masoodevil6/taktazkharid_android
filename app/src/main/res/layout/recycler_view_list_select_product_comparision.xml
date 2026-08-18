@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardView_recyclerViewListSelectProductComparision_parentProduct"
+    android:clickable="true"
+    android:foreground="?android:selectableItemBackground"
+    android:layout_marginRight="@dimen/marginSurroundingStandard"
+    android:layout_marginLeft="@dimen/marginSurroundingStandard"
+    android:layout_marginTop="@dimen/marginSurroundingStandard"
+    android:layout_marginBottom="@dimen/marginSurroundingStandard"
+    app:cardCornerRadius="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:background="@color/grey_100"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imageView_recyclerViewListSelectProductComparision_imgProduct"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentRight="true"
+            android:background="@color/white"
+            android:layout_marginTop="@dimen/marginCenterStandard"
+            android:layout_marginRight="@dimen/marginCenterStandard"
+            android:layout_marginBottom="@dimen/marginCenterStandard"
+            android:layout_width="150dp"
+            android:layout_height="150dp"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListSelectProductComparision_titleProduct"
+            android:layout_alignParentTop="true"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListSelectProductComparision_imgProduct"
+            android:paddingRight="@dimen/marginCenterStandard"
+            android:paddingLeft="@dimen/marginCenterStandard"
+            android:paddingTop="@dimen/marginSurroundingStandard"
+            android:ellipsize="end"
+            android:gravity="right"
+            tools:text="نام فارسی محصول"
+            style="@style/text_grey_medium"
+            android:minLines="2"
+            android:maxLines="2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <View
+            android:layout_below="@+id/textView_recyclerViewListSelectProductComparision_titleProduct"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListSelectProductComparision_imgProduct"
+            android:layout_width="match_parent"
+            android:layout_margin="0dp"
+            android:layout_height="1dp"
+            style="@style/line_white_separately"/>
+
+        <TextView
+            android:id="@+id/textView_recyclerViewListSelectProductComparision_titleProductEn"
+            android:layout_below="@+id/textView_recyclerViewListSelectProductComparision_titleProduct"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListSelectProductComparision_imgProduct"
+            android:layout_alignParentRight="@dimen/marginCenterStandard"
+            android:paddingLeft="@dimen/marginCenterStandard"
+            android:paddingRight="@dimen/marginCenterStandard"
+            android:paddingTop="@dimen/marginSurroundingStandard"
+            android:ellipsize="end"
+            android:gravity="left"
+            tools:text="name en product"
+            style="@style/text_grey_medium"
+            android:minLines="2"
+            android:maxLines="2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+        <View
+            android:layout_below="@+id/textView_recyclerViewListSelectProductComparision_titleProductEn"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListSelectProductComparision_imgProduct"
+            android:layout_width="match_parent"
+            android:layout_margin="0dp"
+            android:layout_height="1dp"
+            style="@style/line_white_separately"/>
+
+
+        <RelativeLayout
+            android:layout_below="@+id/textView_recyclerViewListSelectProductComparision_titleProductEn"
+            android:layout_alignParentLeft="true"
+            android:layout_toLeftOf="@+id/imageView_recyclerViewListSelectProductComparision_imgProduct"
+            android:gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/textView_recyclerViewListSelectProductComparision_passPriceProduct"
+                android:layout_alignParentLeft="true"
+                android:text="@string/searchProductActivity_textView_passPriceProduct"
+                style="@style/text_grey_medium"
+                android:textStyle="bold"
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                android:layout_marginLeft="@dimen/marginCenterStandard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/textView_recyclerViewListSelectProductComparision_totalPriceProduct"
+                android:layout_toRightOf="@+id/textView_recyclerViewListSelectProductComparision_passPriceProduct"
+                tools:text="2,000,000"
+                style="@style/text_grey_medium"
+                android:textStyle="bold"
+                android:layout_marginTop="@dimen/marginSurroundingStandard"
+                android:layout_marginLeft="@dimen/marginCenterStandard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/textView_recyclerViewListSelectProductComparision_realPriceProduct"
+                android:layout_below="@+id/textView_recyclerViewListSelectProductComparision_totalPriceProduct"
+                android:layout_alignParentLeft="true"
+                android:layout_alignRight="@+id/textView_recyclerViewListSelectProductComparision_totalPriceProduct"
+                tools:text="2,000,000"
+                style="@style/text_grey_medium"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:background="@drawable/drawable_line_throug_black_price"
+                android:layout_marginTop="@dimen/marginCenterStandard"
+                android:layout_marginLeft="@dimen/marginSurroundingStandard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </RelativeLayout>
+        
+    </RelativeLayout>
+
+
+
+</androidx.cardview.widget.CardView>
